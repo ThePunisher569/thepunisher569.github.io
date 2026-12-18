@@ -1,0 +1,1993 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="cyber" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+    <!-- ======================================================================
+         SEO & METADATA (Optimized for Search Engines & Social Sharing)
+         ====================================================================== -->
+    <title>Aatif Momin | Software Engineer — Java, Spring Boot &amp; Flutter Portfolio</title>
+    <meta name="description" content="Portfolio of Aatif Momin (thepunisher569) — Software Engineer with 2+ years of experience in Java, Spring Boot, Microservices, Flutter, Cloud & Distributed Systems. CDAC IACSD (83%)." />
+    <meta name="keywords" content="Aatif Momin, thepunisher569, Software Engineer, Java Developer, Spring Boot Developer, Flutter Developer, Full Stack Developer, CDAC IACSD, Pune University, Nashik, Portfolio" />
+    <meta name="author" content="Aatif Momin" />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#050816" />
+    <link rel="canonical" href="https://thepunisher569.github.io/" />
+
+    <!-- Open Graph / LinkedIn / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://thepunisher569.github.io/" />
+    <meta property="og:title" content="Aatif Momin | Software Engineer Portfolio" />
+    <meta property="og:description" content="Software Engineer crafting scalable Spring Boot backends, Cloud systems, and responsive Flutter applications. Explore live demos, experience at Amdocs & ECGIT, and projects." />
+    <meta property="og:site_name" content="Aatif Momin — thepunisher569.github.io" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Aatif Momin | Software Engineer" />
+    <meta name="twitter:description" content="2+ yrs Software Engineer | Java, Spring Boot, Flutter, Docker, Cloud & Distributed Systems." />
+
+    <!-- Inline HD SVG Favicon (Zero External Asset Requests) -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%2322d3ee'/%3E%3Cstop offset='100%25' stop-color='%236366f1'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%23050816'/%3E%3Crect x='2' y='2' width='60' height='60' rx='14' fill='none' stroke='url(%23g)' stroke-width='3'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='monospace' font-weight='bold' font-size='26' fill='url(%23g)'%3EAM%3C/text%3E%3C/svg%3E" />
+
+    <!-- Structured Data (Schema.org Person JSON-LD for Rich SEO) -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Aatif Momin",
+        "alternateName": "thepunisher569",
+        "url": "https://thepunisher569.github.io/",
+        "email": "mailto:aatifmo635@outlook.com",
+        "telephone": "+91-7972713568",
+        "jobTitle": "Software Engineer",
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Nashik",
+            "addressRegion": "Maharashtra",
+            "addressCountry": "IN"
+        },
+        "alumniOf": [
+            {
+                "@type": "EducationalOrganization",
+                "name": "IACSD, Akurdi (CDAC Advanced Computing)"
+            },
+            {
+                "@type": "CollegeOrUniversity",
+                "name": "Pune University"
+            }
+        ],
+        "sameAs": [
+            "https://www.github.com/thepunisher569",
+            "https://www.linkedin.com/in/momin-aatif"
+        ],
+        "knowsAbout": [
+            "Java", "Spring Boot", "Spring Security", "Flutter", "Dart",
+            "Microservices", "Docker", "Kubernetes", "MySQL", "AWS", "RESTful APIs"
+        ]
+    }
+    </script>
+
+    <!-- ======================================================================
+         FONTS & LIBRARIES (Coder Typography + Tailwind CSS + Lucide Icons)
+         ====================================================================== -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                        display: ['Space Grotesk', 'system-ui', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace']
+                    }
+                }
+            }
+        };
+    </script>
+
+    <!-- Lucide Icons Library -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- ======================================================================
+         CUSTOM THEME VARIABLES, GLOW EFFECTS & ANIMATIONS
+         ====================================================================== -->
+    <style>
+        /* Theme Tokens: Cyber (Default), Emerald, Synth, Light */
+        :root,
+        [data-theme="cyber"] {
+            --bg-primary: #050816;
+            --bg-secondary: #0b1124;
+            --bg-card: rgba(13, 20, 42, 0.72);
+            --bg-card-hover: rgba(18, 28, 56, 0.88);
+            --bg-terminal: rgba(7, 11, 24, 0.92);
+            --border-subtle: rgba(148, 163, 184, 0.14);
+            --border-glow: rgba(34, 211, 238, 0.45);
+            --text-primary: #f1f5f9;
+            --text-secondary: #94a3b8;
+            --text-muted: #64748b;
+            --accent-1: #22d3ee;
+            --accent-2: #6366f1;
+            --accent-3: #10b981;
+            --glow-rgb: 34, 211, 238;
+            --glow-rgb-2: 99, 102, 241;
+            --grid-color: rgba(34, 211, 238, 0.045);
+        }
+
+        [data-theme="emerald"] {
+            --bg-primary: #030d0a;
+            --bg-secondary: #071913;
+            --bg-card: rgba(8, 28, 21, 0.75);
+            --bg-card-hover: rgba(12, 40, 30, 0.9);
+            --bg-terminal: rgba(4, 15, 11, 0.94);
+            --border-subtle: rgba(52, 211, 153, 0.15);
+            --border-glow: rgba(16, 185, 129, 0.55);
+            --text-primary: #ecfdf5;
+            --text-secondary: #86efac;
+            --text-muted: #4ade80;
+            --accent-1: #10b981;
+            --accent-2: #06b6d4;
+            --accent-3: #a3e635;
+            --glow-rgb: 16, 185, 129;
+            --glow-rgb-2: 6, 182, 212;
+            --grid-color: rgba(16, 185, 129, 0.055);
+        }
+
+        [data-theme="synth"] {
+            --bg-primary: #0b0518;
+            --bg-secondary: #140a29;
+            --bg-card: rgba(24, 13, 48, 0.75);
+            --bg-card-hover: rgba(34, 18, 66, 0.9);
+            --bg-terminal: rgba(12, 6, 26, 0.94);
+            --border-subtle: rgba(192, 132, 252, 0.16);
+            --border-glow: rgba(192, 132, 252, 0.55);
+            --text-primary: #faf5ff;
+            --text-secondary: #c4b5fd;
+            --text-muted: #9333ea;
+            --accent-1: #c084fc;
+            --accent-2: #f43f5e;
+            --accent-3: #38bdf8;
+            --glow-rgb: 192, 132, 252;
+            --glow-rgb-2: 244, 63, 94;
+            --grid-color: rgba(192, 132, 252, 0.05);
+        }
+
+        [data-theme="light"] {
+            --bg-primary: #f8fafc;
+            --bg-secondary: #eef2f7;
+            --bg-card: rgba(255, 255, 255, 0.86);
+            --bg-card-hover: rgba(255, 255, 255, 0.98);
+            --bg-terminal: #0f172a;
+            --border-subtle: rgba(15, 23, 42, 0.1);
+            --border-glow: rgba(37, 99, 235, 0.45);
+            --text-primary: #0f172a;
+            --text-secondary: #334155;
+            --text-muted: #64748b;
+            --accent-1: #0284c7;
+            --accent-2: #4f46e5;
+            --accent-3: #059669;
+            --glow-rgb: 2, 132, 199;
+            --glow-rgb-2: 79, 70, 229;
+            --grid-color: rgba(15, 23, 42, 0.04);
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html, body {
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+            background-color: var(--bg-primary);
+            color: var(--text-primary);
+            transition: background-color 0.35s ease, color 0.35s ease;
+        }
+
+        /* Subtle Coder Blueprint Grid Background */
+        .bg-coder-grid {
+            background-image:
+                linear-gradient(to right, var(--grid-color) 1px, transparent 1px),
+                linear-gradient(to bottom, var(--grid-color) 1px, transparent 1px);
+            background-size: 42px 42px;
+        }
+
+        /* Ambient Glowing Blobs */
+        .aurora-orb {
+            position: fixed;
+            border-radius: 9999px;
+            filter: blur(110px);
+            pointer-events: none;
+            z-index: 0;
+            opacity: 0.22;
+            transition: background 0.5s ease;
+        }
+        [data-theme="light"] .aurora-orb {
+            opacity: 0.11;
+        }
+
+        /* Background Particle Canvas */
+        #bg-canvas {
+            position: fixed;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        /* Glassmorphic Spotlight Cards */
+        .coder-card {
+            position: relative;
+            background: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+                        border-color 0.28s ease,
+                        box-shadow 0.28s ease,
+                        background-color 0.28s ease;
+            overflow: hidden;
+        }
+
+        .coder-card::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(
+                500px circle at var(--mx, 50%) var(--my, 50%),
+                rgba(var(--glow-rgb), 0.12),
+                transparent 45%
+            );
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            pointer-events: none;
+        }
+
+        .coder-card:hover::before {
+            opacity: 1;
+        }
+
+        .coder-card:hover {
+            border-color: var(--border-glow);
+            box-shadow: 0 10px 36px -10px rgba(var(--glow-rgb), 0.22),
+                        0 0 0 1px rgba(var(--glow-rgb), 0.14);
+            transform: translateY(-3px);
+        }
+
+        /* Gradient Accent Text */
+        .text-gradient {
+            background: linear-gradient(120deg, var(--accent-1) 0%, var(--accent-2) 60%, var(--accent-3) 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        /* Glowing Primary & Secondary Buttons */
+        .btn-glow-primary {
+            position: relative;
+            background: linear-gradient(135deg, var(--accent-1), var(--accent-2));
+            color: #ffffff;
+            font-weight: 600;
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            box-shadow: 0 0 22px rgba(var(--glow-rgb), 0.35),
+                        inset 0 1px 0 rgba(255, 255, 255, 0.3);
+            transition: all 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .btn-glow-primary:hover {
+            transform: translateY(-2px) scale(1.015);
+            box-shadow: 0 0 34px rgba(var(--glow-rgb), 0.55),
+                        0 8px 20px -6px rgba(var(--glow-rgb-2), 0.45);
+        }
+        .btn-glow-primary:active {
+            transform: translateY(0) scale(0.99);
+        }
+
+        .btn-glow-secondary {
+            background: var(--bg-card);
+            color: var(--text-primary);
+            border: 1px solid var(--border-subtle);
+            backdrop-filter: blur(10px);
+            transition: all 0.25s ease;
+        }
+        .btn-glow-secondary:hover {
+            border-color: var(--border-glow);
+            color: var(--accent-1);
+            box-shadow: 0 0 20px rgba(var(--glow-rgb), 0.2);
+            transform: translateY(-2px);
+        }
+
+        /* Active Filter Pill */
+        .filter-pill {
+            border: 1px solid var(--border-subtle);
+            background: var(--bg-card);
+            color: var(--text-secondary);
+            transition: all 0.22s ease;
+        }
+        .filter-pill:hover {
+            border-color: var(--border-glow);
+            color: var(--text-primary);
+        }
+        .filter-pill.active {
+            background: linear-gradient(135deg, rgba(var(--glow-rgb), 0.2), rgba(var(--glow-rgb-2), 0.2));
+            border-color: var(--accent-1);
+            color: var(--accent-1);
+            box-shadow: 0 0 16px rgba(var(--glow-rgb), 0.22);
+        }
+
+        /* Interactive Terminal Styling */
+        .terminal-window {
+            background: var(--bg-terminal);
+            border: 1px solid rgba(var(--glow-rgb), 0.3);
+            box-shadow: 0 22px 55px -15px rgba(0, 0, 0, 0.65),
+                        0 0 28px -8px rgba(var(--glow-rgb), 0.25);
+        }
+
+        /* Blinking Cursor */
+        @keyframes blink {
+            0%, 49% { opacity: 1; }
+            50%, 100% { opacity: 0; }
+        }
+        .cursor-blink {
+            display: inline-block;
+            width: 9px;
+            height: 1.15em;
+            background: var(--accent-1);
+            vertical-align: text-bottom;
+            animation: blink 1s step-end infinite;
+            box-shadow: 0 0 10px var(--accent-1);
+        }
+
+        /* Floating Animation */
+        @keyframes floatSlow {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-6px); }
+        }
+        .animate-float {
+            animation: floatSlow 5s ease-in-out infinite;
+        }
+
+        /* Scroll Reveal Animation */
+        .reveal {
+            opacity: 0;
+            transform: translateY(24px);
+            transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+                        transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Scroll Progress Bar */
+        #scroll-progress {
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 3px;
+            width: 0%;
+            background: linear-gradient(90deg, var(--accent-1), var(--accent-2), var(--accent-3));
+            box-shadow: 0 0 12px var(--accent-1);
+            z-index: 60;
+            transition: width 0.08s linear;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: var(--bg-primary);
+        }
+        ::-webkit-scrollbar-thumb {
+            background: rgba(var(--glow-rgb), 0.3);
+            border-radius: 999px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: rgba(var(--glow-rgb), 0.55);
+        }
+
+        /* Toast Notification */
+        .toast-enter {
+            animation: toastSlideIn 0.3s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+        }
+        @keyframes toastSlideIn {
+            from { opacity: 0; transform: translateY(16px) scale(0.96); }
+            to { opacity: 1; transform: translateY(0) scale(1); }
+        }
+
+        /* Respect reduced motion preference */
+        @media (prefers-reduced-motion: reduce) {
+            .animate-float, .cursor-blink { animation: none !important; }
+            .reveal { opacity: 1 !important; transform: none !important; transition: none !important; }
+        }
+    </style>
+</head>
+<body class="font-sans antialiased bg-coder-grid selection:bg-cyan-400/30 selection:text-cyan-200">
+
+    <!-- Scroll Progress Indicator -->
+    <div id="scroll-progress" aria-hidden="true"></div>
+
+    <!-- Ambient Glowing Aurora Orbs -->
+    <div class="aurora-orb w-[420px] h-[420px] -top-24 -left-24" style="background: radial-gradient(circle, var(--accent-1), transparent 70%);"></div>
+    <div class="aurora-orb w-[460px] h-[460px] top-1/3 -right-32" style="background: radial-gradient(circle, var(--accent-2), transparent 70%);"></div>
+    <div class="aurora-orb w-[380px] h-[380px] bottom-0 left-1/4" style="background: radial-gradient(circle, var(--accent-3), transparent 70%);"></div>
+
+    <!-- Interactive Particle Network Canvas -->
+    <canvas id="bg-canvas" aria-hidden="true"></canvas>
+
+    <!-- ======================================================================
+         STICKY GLASSMORPHIC NAVIGATION HEADER
+         ====================================================================== -->
+    <header class="fixed top-0 inset-x-0 z-50 px-4 sm:px-6 pt-3">
+        <nav class="max-w-7xl mx-auto rounded-2xl px-4 sm:px-6 py-3 flex items-center justify-between border transition-all duration-300"
+             style="background: var(--bg-card); border-color: var(--border-subtle); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);">
+
+            <!-- Brand Logo -->
+            <a href="#top" class="flex items-center gap-2.5 group focus:outline-none">
+                <div class="w-9 h-9 rounded-xl flex items-center justify-center font-mono font-bold text-sm border transition-all duration-300 group-hover:scale-105"
+                     style="background: linear-gradient(135deg, rgba(var(--glow-rgb), 0.16), rgba(var(--glow-rgb-2), 0.22)); border-color: var(--border-glow); color: var(--accent-1); box-shadow: 0 0 16px rgba(var(--glow-rgb), 0.25);">
+                    &lt;AM/&gt;
+                </div>
+                <div class="leading-tight">
+                    <span class="font-display font-bold text-base tracking-tight block" style="color: var(--text-primary);">Aatif Momin</span>
+                    <span class="font-mono text-[11px] block" style="color: var(--accent-1);">thepunisher569.github.io</span>
+                </div>
+            </a>
+
+            <!-- Desktop Navigation Links -->
+            <div class="hidden lg:flex items-center gap-1 font-mono text-xs">
+                <a href="#about" class="nav-link px-3 py-2 rounded-lg transition-colors hover:bg-white/5" style="color: var(--text-secondary);">01. About</a>
+                <a href="#skills" class="nav-link px-3 py-2 rounded-lg transition-colors hover:bg-white/5" style="color: var(--text-secondary);">02. Skills</a>
+                <a href="#experience" class="nav-link px-3 py-2 rounded-lg transition-colors hover:bg-white/5" style="color: var(--text-secondary);">03. Experience</a>
+                <a href="#projects" class="nav-link px-3 py-2 rounded-lg transition-colors hover:bg-white/5" style="color: var(--text-secondary);">04. Projects</a>
+                <a href="#education" class="nav-link px-3 py-2 rounded-lg transition-colors hover:bg-white/5" style="color: var(--text-secondary);">05. Education</a>
+                <a href="#contact" class="nav-link px-3 py-2 rounded-lg transition-colors hover:bg-white/5" style="color: var(--text-secondary);">06. Contact</a>
+            </div>
+
+            <!-- Right Controls: Theme Switcher + CTA + Mobile Menu -->
+            <div class="flex items-center gap-2">
+                <!-- Theme Switcher Button -->
+                <button id="theme-cycle-btn" type="button" title="Switch Coder Theme"
+                        aria-label="Switch color theme"
+                        class="p-2.5 rounded-xl border flex items-center gap-1.5 text-xs font-mono transition-all hover:scale-105 cursor-pointer"
+                        style="background: var(--bg-secondary); border-color: var(--border-subtle); color: var(--accent-1);">
+                    <i data-lucide="palette" class="w-4 h-4"></i>
+                    <span id="theme-label" class="hidden sm:inline capitalize">Cyber</span>
+                </button>
+
+                <!-- Hire Me CTA -->
+                <a href="#contact" class="hidden sm:inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-mono btn-glow-primary">
+                    <i data-lucide="terminal" class="w-3.5 h-3.5"></i>
+                    <span>Hire Me</span>
+                </a>
+
+                <!-- Mobile Hamburger Toggle -->
+                <button id="mobile-menu-btn" type="button" aria-label="Toggle Navigation Menu"
+                        class="lg:hidden p-2.5 rounded-xl border transition-colors"
+                        style="background: var(--bg-secondary); border-color: var(--border-subtle); color: var(--text-primary);">
+                    <i data-lucide="menu" class="w-5 h-5"></i>
+                </button>
+            </div>
+        </nav>
+
+        <!-- Mobile Slide-Down Drawer -->
+        <div id="mobile-menu" class="hidden lg:hidden max-w-7xl mx-auto mt-2 rounded-2xl p-4 border shadow-2xl"
+             style="background: var(--bg-secondary); border-color: var(--border-glow); backdrop-filter: blur(18px);">
+            <div class="grid grid-cols-2 gap-2 font-mono text-xs">
+                <a href="#about" class="mobile-nav-link p-3 rounded-xl border text-center" style="border-color: var(--border-subtle); color: var(--text-primary);">01. About</a>
+                <a href="#skills" class="mobile-nav-link p-3 rounded-xl border text-center" style="border-color: var(--border-subtle); color: var(--text-primary);">02. Skills</a>
+                <a href="#experience" class="mobile-nav-link p-3 rounded-xl border text-center" style="border-color: var(--border-subtle); color: var(--text-primary);">03. Experience</a>
+                <a href="#projects" class="mobile-nav-link p-3 rounded-xl border text-center" style="border-color: var(--border-subtle); color: var(--text-primary);">04. Projects</a>
+                <a href="#education" class="mobile-nav-link p-3 rounded-xl border text-center" style="border-color: var(--border-subtle); color: var(--text-primary);">05. Education</a>
+                <a href="#contact" class="mobile-nav-link p-3 rounded-xl border text-center" style="border-color: var(--border-subtle); color: var(--accent-1);">06. Contact</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ======================================================================
+         MAIN CONTENT WRAPPER
+         ====================================================================== -->
+    <main id="top" class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 sm:pt-32 pb-16 space-y-24 sm:space-y-28">
+
+        <!-- ==================================================================
+             SECTION 1: LANDSCAPE HERO (Left Intro + Right Interactive Terminal)
+             ================================================================== -->
+        <section id="about" class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center min-h-[72vh]">
+
+            <!-- Left Column: Identity, Typewriter Role, Bio & CTAs -->
+            <div class="lg:col-span-7 space-y-6">
+                <!-- Live Availability Badge -->
+                <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full border font-mono text-xs"
+                     style="background: rgba(var(--glow-rgb), 0.08); border-color: var(--border-glow); color: var(--accent-1);">
+                    <span class="relative flex h-2.5 w-2.5">
+                        <span class="animate-ping absolute inline-flex h-full w-full rounded-full opacity-75" style="background: var(--accent-3);"></span>
+                        <span class="relative inline-flex rounded-full h-2.5 w-2.5" style="background: var(--accent-3);"></span>
+                    </span>
+                    <span>Open to Software Engineer / Backend &amp; Full-Stack Roles</span>
+                </div>
+
+                <!-- Main Typographic Hero Headline -->
+                <div class="space-y-2">
+                    <p class="font-mono text-sm tracking-wide" style="color: var(--accent-1);">
+                        &gt; Hello, World! I am
+                    </p>
+                    <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight leading-[1.08]">
+                        <span class="text-gradient">Aatif Momin</span>
+                    </h1>
+                    <div class="font-mono text-lg sm:text-xl lg:text-2xl font-medium min-h-[2rem] flex items-center flex-wrap gap-1" style="color: var(--text-primary);">
+                        <span style="color: var(--accent-2);">$</span>
+                        <span id="typewriter-text">Software Engineer</span>
+                        <span class="cursor-blink" aria-hidden="true"></span>
+                    </div>
+                </div>
+
+                <!-- Executive Summary -->
+                <p class="text-base sm:text-lg leading-relaxed max-w-2xl" style="color: var(--text-secondary);">
+                    Software Engineer with <strong style="color: var(--text-primary);">2+ years of industry experience</strong> across MNC (<strong style="color: var(--text-primary);">Amdocs</strong>) and startup environments. Bridging <strong style="color: var(--text-primary);">Java, Spring Boot, Cloud &amp; Distributed Systems</strong> with production <strong style="color: var(--text-primary);">Flutter</strong> cross-platform engineering — backed by <strong style="color: var(--text-primary);">CDAC Advanced Computing (83%)</strong> from IACSD, Akurdi.
+                </p>
+
+                <!-- Primary Action Buttons -->
+                <div class="flex flex-wrap items-center gap-3 pt-1">
+                    <a href="#projects" class="btn-glow-primary inline-flex items-center gap-2 px-6 py-3.5 rounded-xl text-sm font-mono">
+                        <i data-lucide="rocket" class="w-4 h-4"></i>
+                        <span>Explore Projects</span>
+                    </a>
+                    <a href="#contact" class="btn-glow-secondary inline-flex items-center gap-2 px-5 py-3.5 rounded-xl text-sm font-mono">
+                        <i data-lucide="mail" class="w-4 h-4"></i>
+                        <span>Contact Card</span>
+                    </a>
+                    <a href="https://www.github.com/thepunisher569" target="_blank" rel="noopener noreferrer"
+                       class="btn-glow-secondary inline-flex items-center gap-2 px-4 py-3.5 rounded-xl text-sm font-mono"
+                       aria-label="Visit Aatif Momin GitHub">
+                        <i data-lucide="github" class="w-4 h-4"></i>
+                        <span>GitHub</span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/momin-aatif" target="_blank" rel="noopener noreferrer"
+                       class="btn-glow-secondary inline-flex items-center gap-2 px-4 py-3.5 rounded-xl text-sm font-mono"
+                       aria-label="Visit Aatif Momin LinkedIn">
+                        <i data-lucide="linkedin" class="w-4 h-4"></i>
+                        <span>LinkedIn</span>
+                    </a>
+                </div>
+
+                <!-- Quick Landscape Metric Bento Strip -->
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-3">
+                    <div class="coder-card rounded-xl p-3.5">
+                        <div class="font-display text-2xl font-bold text-gradient">2+ Yrs</div>
+                        <div class="font-mono text-[11px] mt-0.5" style="color: var(--text-secondary);">Industry Exp.</div>
+                    </div>
+                    <div class="coder-card rounded-xl p-3.5">
+                        <div class="font-display text-2xl font-bold text-gradient">83%</div>
+                        <div class="font-mono text-[11px] mt-0.5" style="color: var(--text-secondary);">CDAC IACSD '26</div>
+                    </div>
+                    <div class="coder-card rounded-xl p-3.5">
+                        <div class="font-display text-2xl font-bold text-gradient">6+</div>
+                        <div class="font-mono text-[11px] mt-0.5" style="color: var(--text-secondary);">Shipped Systems</div>
+                    </div>
+                    <div class="coder-card rounded-xl p-3.5">
+                        <div class="font-display text-2xl font-bold text-gradient" id="github-repo-count">Live</div>
+                        <div class="font-mono text-[11px] mt-0.5" style="color: var(--text-secondary);">GitHub Repos</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Column: Interactive Glowing Developer Terminal -->
+            <div class="lg:col-span-5">
+                <div class="terminal-window rounded-2xl overflow-hidden animate-float">
+                    <!-- Terminal Top Bar -->
+                    <div class="px-4 py-3 flex items-center justify-between border-b border-slate-700/60 bg-slate-900/90">
+                        <div class="flex items-center gap-2">
+                            <span class="w-3 h-3 rounded-full bg-rose-500 shadow-[0_0_8px_#f43f5e]"></span>
+                            <span class="w-3 h-3 rounded-full bg-amber-400 shadow-[0_0_8px_#fbbf24]"></span>
+                            <span class="w-3 h-3 rounded-full bg-emerald-400 shadow-[0_0_8px_#34d399]"></span>
+                        </div>
+                        <span class="font-mono text-[11px] text-slate-400">aatif@thepunisher569: ~/portfolio</span>
+                        <span class="font-mono text-[10px] px-2 py-0.5 rounded bg-cyan-500/15 text-cyan-300 border border-cyan-500/30">zsh</span>
+                    </div>
+
+                    <!-- Terminal Output Body -->
+                    <div id="terminal-output" class="p-4 sm:p-5 font-mono text-xs sm:text-[13px] leading-relaxed text-slate-200 space-y-2.5 h-[310px] overflow-y-auto">
+                        <div>
+                            <span class="text-emerald-400">aatif@dev</span>:<span class="text-cyan-400">~</span>$ <span class="text-slate-100">cat DeveloperProfile.java</span>
+                        </div>
+                        <pre class="text-[11.5px] sm:text-xs leading-relaxed overflow-x-auto text-slate-300"><span class="text-purple-400">public record</span> <span class="text-cyan-300">Engineer</span>(
+  <span class="text-amber-300">String</span> name,
+  <span class="text-amber-300">String</span> location,
+  <span class="text-amber-300">String[]</span> coreStack,
+  <span class="text-amber-300">String</span> status
+) {
+  <span class="text-purple-400">static final</span> <span class="text-cyan-300">Engineer</span> AATIF = <span class="text-purple-400">new</span> <span class="text-cyan-300">Engineer</span>(
+    <span class="text-emerald-300">"Aatif Momin"</span>,
+    <span class="text-emerald-300">"Nashik, India"</span>,
+    <span class="text-purple-400">new</span> <span class="text-amber-300">String[]</span>{<span class="text-emerald-300">"Java"</span>, <span class="text-emerald-300">"Spring Boot"</span>, <span class="text-emerald-300">"Flutter"</span>, <span class="text-emerald-300">"Docker"</span>, <span class="text-emerald-300">"Cloud"</span>},
+    <span class="text-emerald-300">"READY_TO_BUILD"</span>
+  );
+}</pre>
+                        <div class="text-slate-400 text-[11px] pt-1 border-t border-slate-800">
+                            Tip: Click a quick command below or type <span class="text-cyan-300">help</span>.
+                        </div>
+                    </div>
+
+                    <!-- Quick Interactive Command Chips -->
+                    <div class="px-4 py-2.5 border-t border-slate-800 bg-slate-950/70 flex flex-wrap items-center gap-1.5 font-mono text-[11px]">
+                        <button type="button" data-cmd="whoami" class="term-chip px-2.5 py-1 rounded-md bg-slate-800/80 hover:bg-cyan-500/20 text-cyan-300 border border-slate-700 hover:border-cyan-400/50 transition-colors cursor-pointer">whoami</button>
+                        <button type="button" data-cmd="skills" class="term-chip px-2.5 py-1 rounded-md bg-slate-800/80 hover:bg-cyan-500/20 text-emerald-300 border border-slate-700 hover:border-emerald-400/50 transition-colors cursor-pointer">skills</button>
+                        <button type="button" data-cmd="projects" class="term-chip px-2.5 py-1 rounded-md bg-slate-800/80 hover:bg-cyan-500/20 text-indigo-300 border border-slate-700 hover:border-indigo-400/50 transition-colors cursor-pointer">projects</button>
+                        <button type="button" data-cmd="contact" class="term-chip px-2.5 py-1 rounded-md bg-slate-800/80 hover:bg-cyan-500/20 text-amber-300 border border-slate-700 hover:border-amber-400/50 transition-colors cursor-pointer">contact</button>
+                        <button type="button" data-cmd="clear" class="term-chip px-2.5 py-1 rounded-md bg-slate-800/80 hover:bg-rose-500/20 text-rose-300 border border-slate-700 hover:border-rose-400/50 transition-colors cursor-pointer">clear</button>
+                    </div>
+
+                    <!-- Live Terminal Input Form -->
+                    <form id="terminal-form" class="px-4 py-2.5 border-t border-slate-800 bg-slate-900/90 flex items-center gap-2 font-mono text-xs">
+                        <span class="text-emerald-400 shrink-0">$</span>
+                        <input id="terminal-input" type="text" autocomplete="off" spellcheck="false"
+                               placeholder="Type 'help', 'whoami', 'edu', 'contact'..."
+                               aria-label="Interactive developer terminal command input"
+                               class="w-full bg-transparent text-slate-100 placeholder-slate-500 focus:outline-none" />
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================================================================
+             SECTION 2: TECHNICAL SKILLS ARSENAL (Bento Grid + Category Filter)
+             ================================================================== -->
+        <section id="skills" class="reveal space-y-8 scroll-mt-28">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+                <div>
+                    <p class="font-mono text-xs uppercase tracking-widest mb-1.5" style="color: var(--accent-1);">// 02. Technical Arsenal</p>
+                    <h2 class="font-display text-3xl sm:text-4xl font-bold tracking-tight">Skills &amp; Architecture</h2>
+                </div>
+                <p class="text-sm max-w-md" style="color: var(--text-secondary);">
+                    Full-stack engineering toolkit combining enterprise Java/Spring Boot backend systems, cloud infrastructure, and cross-platform Flutter UI.
+                </p>
+            </div>
+
+            <!-- Landscape 3-Column Bento Grid of Skills -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+
+                <!-- Card 1: Programming Languages -->
+                <article class="coder-card rounded-2xl p-6 space-y-4">
+                    <div class="flex items-center justify-between">
+                        <div class="w-11 h-11 rounded-xl flex items-center justify-center border"
+                             style="background: rgba(var(--glow-rgb), 0.12); border-color: var(--border-glow); color: var(--accent-1);">
+                            <i data-lucide="code-2" class="w-5 h-5"></i>
+                        </div>
+                        <span class="font-mono text-[11px] px-2.5 py-1 rounded-full border" style="border-color: var(--border-subtle); color: var(--text-secondary);">Core</span>
+                    </div>
+                    <h3 class="font-display font-bold text-lg">Programming Languages</h3>
+                    <div class="flex flex-wrap gap-2 font-mono text-xs">
+                        <span class="px-2.5 py-1 rounded-lg border" style="background: var(--bg-secondary); border-color: var(--border-glow); color: var(--accent-1);">Java</span>
+                        <span class="px-2.5 py-1 rounded-lg border" style="background: var(--bg-secondary); border-color: var(--border-glow); color: var(--accent-1);">Dart</span>
+                        <span class="px-2.5 py-1 rounded-lg border" style="background: var(--bg-secondary); border-color: var(--border-subtle); color: var(--text-primary);">Python</span>
+                        <span class="px-2.5 py-1 rounded-lg border" style="background: var(--bg-secondary); border-color: var(--border-subtle); color: var(--text-primary);">C / C++</span>
+                        <span class="px-2.5 py-1 rounded-lg border" style="background: var(--bg-secondary); border-color: var(--border-subtle); color: var(--text-primary);">Go</span>
+                        <span class="px-2.5 py-1 rounded-lg border" style="background: var(--bg-secondary); border-color: var(--border-subtle); color: var(--text-primary);">JavaScript</span>
+                        <span class="px-2.5 py-1 rounded-lg border" style="background: var(--bg-secondary); border-color: var(--border-subtle); color: var(--text-primary);">C#</span>
+                        <span class="px-2.5 py-1 rounded-lg border" style="background: var(--bg-secondary); border-color: var(--border-subtle); color: var(--text-primary);">SQL &amp; Bash</span>
+                    </div>
+                </article>
+
+                <!-- Card 2: Backend & Frameworks -->
+                <article class="coder-card rounded-2xl p-6 space-y-4">
+                    <div class="flex items-center justify-between">
+                        <div class="w-11 h-11 rounded-xl flex items-center justify-center border"
+                             style="background: rgba(var(--glow-rgb-2), 0.14); border-color: var(--border-glow); color: var(--accent-2);">
+                            <i data-lucide="server" class="w-5 h-5"></i>
+                        </div>
+                        <span class="font-mono text-[11px] px-2.5 py-1 rounded-full border" style="border-color: var(--border-subtle); color: var(--text-secondary);">Backend</span>
+                    </div>
+                    <h3 class="font-display font-bold text-lg">Spring Boot &amp; Backend</h3>
+                    <div class="flex flex-wrap gap-2 font-mono text-xs">
+                        <span class="px-2.5 py-1 rounded-lg border" style="background: var(--bg-secondary); border-color: var(--border-glow); color: var(--accent-1);">Spring Boot</span>
+                        <span class="px-2.5 py-1 rounded-lg border" style="background: var(--bg-secondary); border-color: var(--border-subtle); color: var(--text-primary);">Spring Security</span>
+                        <span class="px-2.5 py-1 rounded-lg border" style="background: var(--bg-secondary); border-color: var(--border-subtle); color: var(--text-primary);">Spring Data JPA</span>
+                        <span class="px-2.5 py-1 rounded-lg border" style="background: var(--bg-secondary); border-color: var(--border-subtle); color: var(--text-primary);">Hibernate</span>
+                        <span class="px-2.5 py-1 rounded-lg border" style="background: var(--bg-secondary); border-color: var(--border-subtle); color: var(--text-primary);">JWT &amp; BCrypt</span>
+                        <span class="px-2.5 py-1 rounded-lg border" style="background: var(--bg-secondary); border-color: var(--border-subtle); color: var(--text-primary);">RESTful APIs</span>
+                        <span class="px-2.5 py-1 rounded-lg border" style="background: var(--bg-secondary); border-color: var(--border-subtle); color: var(--text-primary);">Razorpay SDK</span>
+                    </div>
+                </article>
+
+                <!-- Card 3: Cloud & Distributed Systems -->
+                <article class="coder-card rounded-2xl p-6 space-y-4">
+                    <div class="flex items-center justify-between">
+                        <div class="w-11 h-11 rounded-xl flex items-center justify-center border"
+                             style="background: rgba(16, 185, 129, 0.14); border-color: var(--border-glow); color: var(--accent-3);">
+                            <i data-lucide="cloud-cog" class="w-5 h-5"></i>
+                        </div>
+                        <span class="font-mono text-[11px] px-2.5 py-1 rounded-full border" style="border-color: var(--border-subtle); color: var(--text-secondary);">Infra</span>
+                    </div>
+                    <h3 class="font-display font-bold text-lg">Cloud &amp; Distributed Systems</h3>
+                    <div class="flex flex-wrap gap-2 font-mono text-xs">
+                        <span class="px-2.5 py-1 rounded-lg border" style="background: var(--bg-secondary); border-color: var(--border-glow); color: var(--accent-1);">Docker &amp; Compose</span>
+                        <span class="px-2.5 py-1 rounded-lg border" style="background: var(--bg-secondary); border-color: var(--border-subtle); color: var(--text-primary);">Kubernetes</span>
+                        <span class="px-2.5 py-1 rounded-lg border" style="background: var(--bg-secondary); border-color: var(--border-subtle); color: var(--text-primary);">AWS</span>
+                        <span class="px-2.5 py-1 rounded-lg border" style="background: var(--bg-secondary); border-color: var(--border-subtle); color: var(--text-primary);">Azure</span>
+                        <span class="px-2.5 py-1 rounded-lg border" style="background: var(--bg-secondary); border-color: var(--border-subtle); color: var(--text-primary);">GCP</span>
+                        <span class="px-2.5 py-1 rounded-lg border" style="background: var(--bg-secondary); border-color: var(--border-subtle); color: var(--text-primary);">Microservices</span>
+                        <span class="px-2.5 py-1 rounded-lg border" style="background: var(--bg-secondary); border-color: var(--border-subtle); color: var(--text-primary);">Jenkins CI/CD</span>
+                    </div>
+                </article>
+
+                <!-- Card 4: Cross-Platform & Frontend -->
+                <article class="coder-card rounded-2xl p-6 space-y-4">
+                    <div class="flex items-center justify-between">
+                        <div class="w-11 h-11 rounded-xl flex items-center justify-center border"
+                             style="background: rgba(var(--glow-rgb), 0.12); border-color: var(--border-glow); color: var(--accent-1);">
+                            <i data-lucide="smartphone" class="w-5 h-5"></i>
+                        </div>
+                        <span class="font-mono text-[11px] px-2.5 py-1 rounded-full border" style="border-color: var(--border-subtle); color: var(--text-secondary);">Client UI</span>
+                    </div>
+                    <h3 class="font-display font-bold text-lg">Flutter, Mobile &amp; Web</h3>
+                    <div class="flex flex-wrap gap-2 font-mono text-xs">
+                        <span class="px-2.5 py-1 rounded-lg border" style="background: var(--bg-secondary); border-color: var(--border-glow); color: var(--accent-1);">Flutter</span>
+                        <span class="px-2.5 py-1 rounded-lg border" style="background: var(--bg-secondary); border-color: var(--border-subtle); color: var(--text-primary);">React</span>
+                        <span class="px-2.5 py-1 rounded-lg border" style="background: var(--bg-secondary); border-color: var(--border-subtle); color: var(--text-primary);">BLoC / Provider</span>
+                        <span class="px-2.5 py-1 rounded-lg border" style="background: var(--bg-secondary); border-color: var(--border-subtle); color: var(--text-primary);">GetX / Riverpod</span>
+                        <span class="px-2.5 py-1 rounded-lg border" style="background: var(--bg-secondary); border-color: var(--border-subtle); color: var(--text-primary);">Android SDK</span>
+                        <span class="px-2.5 py-1 rounded-lg border" style="background: var(--bg-secondary); border-color: var(--border-subtle); color: var(--text-primary);">HTML / CSS / PWA</span>
+                        <span class="px-2.5 py-1 rounded-lg border" style="background: var(--bg-secondary); border-color: var(--border-subtle); color: var(--text-primary);">Figma</span>
+                    </div>
+                </article>
+
+                <!-- Card 5: Databases & Storage -->
+                <article class="coder-card rounded-2xl p-6 space-y-4">
+                    <div class="flex items-center justify-between">
+                        <div class="w-11 h-11 rounded-xl flex items-center justify-center border"
+                             style="background: rgba(var(--glow-rgb-2), 0.14); border-color: var(--border-glow); color: var(--accent-2);">
+                            <i data-lucide="database" class="w-5 h-5"></i>
+                        </div>
+                        <span class="font-mono text-[11px] px-2.5 py-1 rounded-full border" style="border-color: var(--border-subtle); color: var(--text-secondary);">Data</span>
+                    </div>
+                    <h3 class="font-display font-bold text-lg">Databases &amp; Persistence</h3>
+                    <div class="flex flex-wrap gap-2 font-mono text-xs">
+                        <span class="px-2.5 py-1 rounded-lg border" style="background: var(--bg-secondary); border-color: var(--border-glow); color: var(--accent-1);">MySQL</span>
+                        <span class="px-2.5 py-1 rounded-lg border" style="background: var(--bg-secondary); border-color: var(--border-subtle); color: var(--text-primary);">MongoDB</span>
+                        <span class="px-2.5 py-1 rounded-lg border" style="background: var(--bg-secondary); border-color: var(--border-subtle); color: var(--text-primary);">Firestore</span>
+                        <span class="px-2.5 py-1 rounded-lg border" style="background: var(--bg-secondary); border-color: var(--border-subtle); color: var(--text-primary);">SQLite</span>
+                        <span class="px-2.5 py-1 rounded-lg border" style="background: var(--bg-secondary); border-color: var(--border-subtle); color: var(--text-primary);">Hive</span>
+                        <span class="px-2.5 py-1 rounded-lg border" style="background: var(--bg-secondary); border-color: var(--border-subtle); color: var(--text-primary);">Room DB</span>
+                        <span class="px-2.5 py-1 rounded-lg border" style="background: var(--bg-secondary); border-color: var(--border-subtle); color: var(--text-primary);">Firebase</span>
+                    </div>
+                </article>
+
+                <!-- Card 6: Architecture, Tools & OS -->
+                <article class="coder-card rounded-2xl p-6 space-y-4">
+                    <div class="flex items-center justify-between">
+                        <div class="w-11 h-11 rounded-xl flex items-center justify-center border"
+                             style="background: rgba(16, 185, 129, 0.14); border-color: var(--border-glow); color: var(--accent-3);">
+                            <i data-lucide="layers" class="w-5 h-5"></i>
+                        </div>
+                        <span class="font-mono text-[11px] px-2.5 py-1 rounded-full border" style="border-color: var(--border-subtle); color: var(--text-secondary);">Craft</span>
+                    </div>
+                    <h3 class="font-display font-bold text-lg">Engineering &amp; Tooling</h3>
+                    <div class="flex flex-wrap gap-2 font-mono text-xs">
+                        <span class="px-2.5 py-1 rounded-lg border" style="background: var(--bg-secondary); border-color: var(--border-glow); color: var(--accent-1);">Clean Architecture</span>
+                        <span class="px-2.5 py-1 rounded-lg border" style="background: var(--bg-secondary); border-color: var(--border-subtle); color: var(--text-primary);">SDLC &amp; Design Patterns</span>
+                        <span class="px-2.5 py-1 rounded-lg border" style="background: var(--bg-secondary); border-color: var(--border-subtle); color: var(--text-primary);">MVC / MVVM / MCP</span>
+                        <span class="px-2.5 py-1 rounded-lg border" style="background: var(--bg-secondary); border-color: var(--border-subtle); color: var(--text-primary);">Git / Perforce</span>
+                        <span class="px-2.5 py-1 rounded-lg border" style="background: var(--bg-secondary); border-color: var(--border-subtle); color: var(--text-primary);">Maven / Gradle</span>
+                        <span class="px-2.5 py-1 rounded-lg border" style="background: var(--bg-secondary); border-color: var(--border-subtle); color: var(--text-primary);">Linux / Postman / JIRA</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ==================================================================
+             SECTION 3: WORK EXPERIENCE TIMELINE (Landscape Cards)
+             ================================================================== -->
+        <section id="experience" class="reveal space-y-8 scroll-mt-28">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+                <div>
+                    <p class="font-mono text-xs uppercase tracking-widest mb-1.5" style="color: var(--accent-1);">// 03. Career Journey</p>
+                    <h2 class="font-display text-3xl sm:text-4xl font-bold tracking-tight">Work Experience</h2>
+                </div>
+                <p class="text-sm max-w-md" style="color: var(--text-secondary);">
+                    Delivering mission-critical telecom billing infrastructure, enterprise analytics optimizers, and production consumer apps.
+                </p>
+            </div>
+
+            <!-- Vertical Glowing Timeline Spine -->
+            <div class="relative pl-6 sm:pl-8 space-y-6 before:content-[''] before:absolute before:left-[11px] sm:before:left-[15px] before:top-3 before:bottom-3 before:w-[2px]"
+                 style="--tw-content: '';">
+                <div class="absolute left-[10px] sm:left-[14px] top-3 bottom-3 w-[2px] rounded-full opacity-40"
+                     style="background: linear-gradient(180deg, var(--accent-1), var(--accent-2), var(--accent-3));"></div>
+
+                <!-- Experience 1: Nowapps Technologies -->
+                <article class="relative coder-card rounded-2xl p-6 sm:p-7">
+                    <span class="absolute -left-[25px] sm:-left-[29px] top-7 w-3.5 h-3.5 rounded-full border-2"
+                          style="background: var(--bg-primary); border-color: var(--accent-1); box-shadow: 0 0 12px var(--accent-1);"></span>
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 lg:gap-6">
+                        <div class="lg:col-span-4 space-y-1.5">
+                            <span class="font-mono text-xs px-2.5 py-1 rounded-md inline-block border"
+                                  style="background: rgba(var(--glow-rgb), 0.1); border-color: var(--border-glow); color: var(--accent-1);">Oct 2023 — Dec 2023</span>
+                            <h3 class="font-display text-xl font-bold pt-1">Nowapps Technologies Pvt Ltd</h3>
+                            <p class="font-mono text-xs font-semibold" style="color: var(--text-secondary);">Flutter Developer &bull; Part Time</p>
+                        </div>
+                        <div class="lg:col-span-8 space-y-3">
+                            <ul class="space-y-2 text-sm leading-relaxed" style="color: var(--text-secondary);">
+                                <li class="flex items-start gap-2.5">
+                                    <i data-lucide="chevron-right" class="w-4 h-4 shrink-0 mt-0.5" style="color: var(--accent-1);"></i>
+                                    <span>Contributed to a general-purpose E-Commerce application named <strong style="color: var(--text-primary);">ChannelKonnect</strong>, a cross-platform multi-role user application built in Flutter.</span>
+                                </li>
+                                <li class="flex items-start gap-2.5">
+                                    <i data-lucide="chevron-right" class="w-4 h-4 shrink-0 mt-0.5" style="color: var(--accent-1);"></i>
+                                    <span>Collaborated on RESTful web service integrations, responsive Material UI components, and Agile sprint workflows tracked in JIRA.</span>
+                                </li>
+                            </ul>
+                            <div class="flex flex-wrap gap-1.5 pt-1 font-mono text-[11px]">
+                                <span class="px-2 py-0.5 rounded border" style="border-color: var(--border-subtle); color: var(--accent-1);">Flutter</span>
+                                <span class="px-2 py-0.5 rounded border" style="border-color: var(--border-subtle); color: var(--text-secondary);">Dart</span>
+                                <span class="px-2 py-0.5 rounded border" style="border-color: var(--border-subtle); color: var(--text-secondary);">RESTful API</span>
+                                <span class="px-2 py-0.5 rounded border" style="border-color: var(--border-subtle); color: var(--text-secondary);">JavaScript</span>
+                                <span class="px-2 py-0.5 rounded border" style="border-color: var(--border-subtle); color: var(--text-secondary);">Material UI</span>
+                                <span class="px-2 py-0.5 rounded border" style="border-color: var(--border-subtle); color: var(--text-secondary);">Postman</span>
+                                <span class="px-2 py-0.5 rounded border" style="border-color: var(--border-subtle); color: var(--text-secondary);">JIRA</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Experience 2: ECGIT Private Limited -->
+                <article class="relative coder-card rounded-2xl p-6 sm:p-7">
+                    <span class="absolute -left-[25px] sm:-left-[29px] top-7 w-3.5 h-3.5 rounded-full border-2"
+                          style="background: var(--bg-primary); border-color: var(--accent-2); box-shadow: 0 0 12px var(--accent-2);"></span>
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 lg:gap-6">
+                        <div class="lg:col-span-4 space-y-1.5">
+                            <span class="font-mono text-xs px-2.5 py-1 rounded-md inline-block border"
+                                  style="background: rgba(var(--glow-rgb-2), 0.12); border-color: var(--border-glow); color: var(--accent-1);">Dec 2022 — Apr 2023</span>
+                            <h3 class="font-display text-xl font-bold pt-1">ECGIT Private Limited</h3>
+                            <p class="font-mono text-xs font-semibold" style="color: var(--text-secondary);">Flutter Developer &bull; Remote | Contractual</p>
+                        </div>
+                        <div class="lg:col-span-8 space-y-3">
+                            <ul class="space-y-2 text-sm leading-relaxed" style="color: var(--text-secondary);">
+                                <li class="flex items-start gap-2.5">
+                                    <i data-lucide="chevron-right" class="w-4 h-4 shrink-0 mt-0.5" style="color: var(--accent-1);"></i>
+                                    <span>Implemented a coal mining Flutter Web App for enterprise client <strong style="color: var(--text-primary);">JSW Energy</strong>, engineering optimization features under <strong style="color: var(--text-primary);">Clean Architecture</strong> principles.</span>
+                                </li>
+                                <li class="flex items-start gap-2.5">
+                                    <i data-lucide="chevron-right" class="w-4 h-4 shrink-0 mt-0.5" style="color: var(--accent-1);"></i>
+                                    <span>Developed the core <strong style="color: var(--text-primary);">"Coal Value Optimizer"</strong> engine comparing coal profiles across multi-condition constraints to identify optimal blends.</span>
+                                </li>
+                                <li class="flex items-start gap-2.5">
+                                    <i data-lucide="chevron-right" class="w-4 h-4 shrink-0 mt-0.5" style="color: var(--accent-1);"></i>
+                                    <span>Built API CRUD integrations, JWT Authentication, JSON serialization, Remote &amp; Local DBs, BLoC state management, theming, and full responsiveness.</span>
+                                </li>
+                            </ul>
+                            <div class="flex flex-wrap gap-1.5 pt-1 font-mono text-[11px]">
+                                <span class="px-2 py-0.5 rounded border" style="border-color: var(--border-subtle); color: var(--accent-1);">Flutter Web</span>
+                                <span class="px-2 py-0.5 rounded border" style="border-color: var(--border-subtle); color: var(--text-secondary);">Clean Architecture</span>
+                                <span class="px-2 py-0.5 rounded border" style="border-color: var(--border-subtle); color: var(--text-secondary);">BLoC</span>
+                                <span class="px-2 py-0.5 rounded border" style="border-color: var(--border-subtle); color: var(--text-secondary);">JWT Auth</span>
+                                <span class="px-2 py-0.5 rounded border" style="border-color: var(--border-subtle); color: var(--text-secondary);">REST CRUD</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Experience 3: Amdocs -->
+                <article class="relative coder-card rounded-2xl p-6 sm:p-7">
+                    <span class="absolute -left-[25px] sm:-left-[29px] top-7 w-3.5 h-3.5 rounded-full border-2"
+                          style="background: var(--bg-primary); border-color: var(--accent-3); box-shadow: 0 0 12px var(--accent-3);"></span>
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 lg:gap-6">
+                        <div class="lg:col-span-4 space-y-1.5">
+                            <span class="font-mono text-xs px-2.5 py-1 rounded-md inline-block border"
+                                  style="background: rgba(16, 185, 129, 0.12); border-color: var(--border-glow); color: var(--accent-3);">Aug 2021 — Aug 2022</span>
+                            <h3 class="font-display text-xl font-bold pt-1">Amdocs</h3>
+                            <p class="font-mono text-xs font-semibold" style="color: var(--text-secondary);">Associate Software Engineer &bull; Pune | Full Time</p>
+                        </div>
+                        <div class="lg:col-span-8 space-y-3">
+                            <ul class="space-y-2 text-sm leading-relaxed" style="color: var(--text-secondary);">
+                                <li class="flex items-start gap-2.5">
+                                    <i data-lucide="chevron-right" class="w-4 h-4 shrink-0 mt-0.5" style="color: var(--accent-3);"></i>
+                                    <span>Maintained Telecom Billing Systems (<strong style="color: var(--text-primary);">RLC, TC, EPC</strong>) critical for charging phone calls, internet, and SMS/MMS for <strong style="color: var(--text-primary);">Yes Optus Australia</strong> and <strong style="color: var(--text-primary);">SingTel Singapore</strong>.</span>
+                                </li>
+                                <li class="flex items-start gap-2.5">
+                                    <i data-lucide="chevron-right" class="w-4 h-4 shrink-0 mt-0.5" style="color: var(--accent-3);"></i>
+                                    <span>Maintained an Enterprise Product Catalogue app (Flutter) supporting SIM cards, routers, mobile plans, and Telnet services.</span>
+                                </li>
+                                <li class="flex items-start gap-2.5">
+                                    <i data-lucide="chevron-right" class="w-4 h-4 shrink-0 mt-0.5" style="color: var(--accent-3);"></i>
+                                    <span>Authored MySQL queries, XML RLC configs, and RLC PITs; managed TC daemons, Perforce VCS, Jenkins CI/CD build flavors, production releases, hotfixes, and DB dumps.</span>
+                                </li>
+                            </ul>
+                            <div class="flex flex-wrap gap-1.5 pt-1 font-mono text-[11px]">
+                                <span class="px-2 py-0.5 rounded border" style="border-color: var(--border-subtle); color: var(--accent-3);">Java</span>
+                                <span class="px-2 py-0.5 rounded border" style="border-color: var(--border-subtle); color: var(--text-secondary);">MySQL</span>
+                                <span class="px-2 py-0.5 rounded border" style="border-color: var(--border-subtle); color: var(--text-secondary);">Bash</span>
+                                <span class="px-2 py-0.5 rounded border" style="border-color: var(--border-subtle); color: var(--text-secondary);">XML</span>
+                                <span class="px-2 py-0.5 rounded border" style="border-color: var(--border-subtle); color: var(--text-secondary);">Jenkins CI/CD</span>
+                                <span class="px-2 py-0.5 rounded border" style="border-color: var(--border-subtle); color: var(--text-secondary);">Apache Maven</span>
+                                <span class="px-2 py-0.5 rounded border" style="border-color: var(--border-subtle); color: var(--text-secondary);">Android SDK</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Experience 4: Inerton -->
+                <article class="relative coder-card rounded-2xl p-6 sm:p-7">
+                    <span class="absolute -left-[25px] sm:-left-[29px] top-7 w-3.5 h-3.5 rounded-full border-2"
+                          style="background: var(--bg-primary); border-color: var(--accent-1); box-shadow: 0 0 12px var(--accent-1);"></span>
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 lg:gap-6">
+                        <div class="lg:col-span-4 space-y-1.5">
+                            <span class="font-mono text-xs px-2.5 py-1 rounded-md inline-block border"
+                                  style="background: rgba(var(--glow-rgb), 0.1); border-color: var(--border-glow); color: var(--accent-1);">Jan 2021 — Jul 2021</span>
+                            <h3 class="font-display text-xl font-bold pt-1">Inerton</h3>
+                            <p class="font-mono text-xs font-semibold" style="color: var(--text-secondary);">Flutter Developer &bull; Remote | Internship</p>
+                        </div>
+                        <div class="lg:col-span-8 space-y-3">
+                            <ul class="space-y-2 text-sm leading-relaxed" style="color: var(--text-secondary);">
+                                <li class="flex items-start gap-2.5">
+                                    <i data-lucide="chevron-right" class="w-4 h-4 shrink-0 mt-0.5" style="color: var(--accent-1);"></i>
+                                    <span>Engineered <strong style="color: var(--text-primary);">"Badli"</strong>, a Google Play Store Android application connecting laborers and owners within the Power Loom Industry (<a href="https://www.inerton.in" target="_blank" rel="noopener noreferrer" class="underline hover:opacity-80" style="color: var(--accent-1);">www.inerton.in</a>).</span>
+                                </li>
+                                <li class="flex items-start gap-2.5">
+                                    <i data-lucide="chevron-right" class="w-4 h-4 shrink-0 mt-0.5" style="color: var(--accent-1);"></i>
+                                    <span>Implemented labor-owner scheduling logic, RESTful APIs, Firebase Phone &amp; Google Authentication, Firestore &amp; Hive local storage, Provider state management, and Urdu localization.</span>
+                                </li>
+                            </ul>
+                            <div class="flex flex-wrap gap-1.5 pt-1 font-mono text-[11px]">
+                                <span class="px-2 py-0.5 rounded border" style="border-color: var(--border-subtle); color: var(--accent-1);">Flutter</span>
+                                <span class="px-2 py-0.5 rounded border" style="border-color: var(--border-subtle); color: var(--text-secondary);">Firebase Auth</span>
+                                <span class="px-2 py-0.5 rounded border" style="border-color: var(--border-subtle); color: var(--text-secondary);">Firestore &amp; Hive</span>
+                                <span class="px-2 py-0.5 rounded border" style="border-color: var(--border-subtle); color: var(--text-secondary);">Provider</span>
+                                <span class="px-2 py-0.5 rounded border" style="border-color: var(--border-subtle); color: var(--text-secondary);">Urdu i18n</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ==================================================================
+             SECTION 4: FEATURED PROJECTS + LIVE CACHED GITHUB REPOS
+             ================================================================== -->
+        <section id="projects" class="reveal space-y-8 scroll-mt-28">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+                <div>
+                    <p class="font-mono text-xs uppercase tracking-widest mb-1.5" style="color: var(--accent-1);">// 04. Engineered Builds</p>
+                    <h2 class="font-display text-3xl sm:text-4xl font-bold tracking-tight">Featured Projects</h2>
+                </div>
+
+                <!-- Interactive Project Category Filter -->
+                <div class="flex flex-wrap gap-2 font-mono text-xs" role="tablist" aria-label="Filter projects by category">
+                    <button type="button" data-filter="all" class="filter-pill active px-3.5 py-2 rounded-xl cursor-pointer">All (6)</button>
+                    <button type="button" data-filter="live" class="filter-pill px-3.5 py-2 rounded-xl cursor-pointer">Live Demos</button>
+                    <button type="button" data-filter="backend" class="filter-pill px-3.5 py-2 rounded-xl cursor-pointer">Full-Stack / Backend</button>
+                    <button type="button" data-filter="mobile" class="filter-pill px-3.5 py-2 rounded-xl cursor-pointer">Mobile &amp; Enterprise</button>
+                </div>
+            </div>
+
+            <!-- Landscape Project Cards Grid -->
+            <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+                <!-- Project 1: Rent-A-Furniture -->
+                <article class="project-card coder-card rounded-2xl flex flex-col justify-between" data-category="backend">
+                    <div>
+                        <!-- HD Inline SVG Architectural Visual -->
+                        <div class="h-44 relative overflow-hidden border-b flex items-center justify-center p-4"
+                             style="border-color: var(--border-subtle); background: linear-gradient(135deg, rgba(16,185,129,0.14), rgba(99,102,241,0.18));">
+                            <svg viewBox="0 0 320 150" class="w-full h-full max-w-[290px]" aria-hidden="true">
+                                <defs>
+                                    <linearGradient id="proj1g" x1="0" y1="0" x2="1" y2="1">
+                                        <stop offset="0%" stop-color="#10b981"/>
+                                        <stop offset="100%" stop-color="#22d3ee"/>
+                                    </linearGradient>
+                                </defs>
+                                <rect x="14" y="20" width="90" height="44" rx="8" fill="#0f172a" stroke="#22d3ee" stroke-width="1.5"/>
+                                <text x="59" y="40" text-anchor="middle" fill="#22d3ee" font-family="monospace" font-size="9" font-weight="bold">React UI</text>
+                                <text x="59" y="53" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="7.5">Razorpay SDK</text>
+
+                                <line x1="104" y1="42" x2="132" y2="42" stroke="url(#proj1g)" stroke-width="2" stroke-dasharray="4 3"/>
+
+                                <rect x="132" y="12" width="114" height="60" rx="8" fill="#0f172a" stroke="#10b981" stroke-width="1.8"/>
+                                <text x="189" y="34" text-anchor="middle" fill="#34d399" font-family="monospace" font-size="9.5" font-weight="bold">Spring Boot API</text>
+                                <text x="189" y="47" text-anchor="middle" fill="#cbd5e1" font-family="monospace" font-size="7.5">JWT + BCrypt Auth</text>
+                                <text x="189" y="60" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="7">Spring Data JPA</text>
+
+                                <line x1="189" y1="72" x2="189" y2="96" stroke="#6366f1" stroke-width="2"/>
+
+                                <rect x="122" y="96" width="134" height="38" rx="8" fill="#0f172a" stroke="#6366f1" stroke-width="1.5"/>
+                                <text x="189" y="114" text-anchor="middle" fill="#a5b4fc" font-family="monospace" font-size="9" font-weight="bold">MySQL + Docker</text>
+                                <text x="189" y="126" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="7.5">Docker Compose Stack</text>
+
+                                <circle cx="282" cy="42" r="20" fill="#0f172a" stroke="#34d399" stroke-width="1.5"/>
+                                <text x="282" y="45" text-anchor="middle" fill="#34d399" font-family="monospace" font-size="8" font-weight="bold">JWT</text>
+                                <line x1="246" y1="42" x2="262" y2="42" stroke="#34d399" stroke-width="1.5"/>
+                            </svg>
+                            <span class="absolute top-3 right-3 font-mono text-[10px] px-2.5 py-1 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-400/40">Full-Stack</span>
+                        </div>
+
+                        <div class="p-6 space-y-3">
+                            <h3 class="font-display font-bold text-xl">Rent-A-Furniture</h3>
+                            <p class="text-sm leading-relaxed" style="color: var(--text-secondary);">
+                                Full-stack furniture rental web platform with Spring Security stateless JWT authentication, BCrypt password hashing, Razorpay SDK digital checkout, Spring Data JPA + MySQL persistence, and Docker Compose containerization.
+                            </p>
+                            <div class="flex flex-wrap gap-1.5 font-mono text-[11px] pt-1">
+                                <span class="px-2 py-0.5 rounded border" style="border-color: var(--border-subtle); color: var(--accent-1);">Spring Boot</span>
+                                <span class="px-2 py-0.5 rounded border" style="border-color: var(--border-subtle); color: var(--text-secondary);">React</span>
+                                <span class="px-2 py-0.5 rounded border" style="border-color: var(--border-subtle); color: var(--text-secondary);">JWT</span>
+                                <span class="px-2 py-0.5 rounded border" style="border-color: var(--border-subtle); color: var(--text-secondary);">Razorpay</span>
+                                <span class="px-2 py-0.5 rounded border" style="border-color: var(--border-subtle); color: var(--text-secondary);">MySQL</span>
+                                <span class="px-2 py-0.5 rounded border" style="border-color: var(--border-subtle); color: var(--text-secondary);">Docker</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6 pt-2 flex items-center gap-3">
+                        <a href="https://www.github.com/thepunisher569" target="_blank" rel="noopener noreferrer"
+                           class="btn-glow-secondary flex-1 inline-flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl font-mono text-xs">
+                            <i data-lucide="github" class="w-3.5 h-3.5"></i>
+                            <span>View on GitHub</span>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Project 2: 13-Month Cotsworth Calendar (LIVE) -->
+                <article class="project-card coder-card rounded-2xl flex flex-col justify-between" data-category="live">
+                    <div>
+                        <div class="h-44 relative overflow-hidden border-b flex items-center justify-center p-4"
+                             style="border-color: var(--border-subtle); background: linear-gradient(135deg, rgba(34,211,238,0.14), rgba(99,102,241,0.18));">
+                            <svg viewBox="0 0 320 150" class="w-full h-full max-w-[280px]" aria-hidden="true">
+                                <rect x="35" y="14" width="250" height="122" rx="12" fill="#0f172a" stroke="#22d3ee" stroke-width="1.6"/>
+                                <rect x="35" y="14" width="250" height="28" rx="12" fill="#164e63"/>
+                                <text x="160" y="32" text-anchor="middle" fill="#67e8f9" font-family="monospace" font-size="10" font-weight="bold">SOL • MONTH 07 / 13 (28 DAYS)</text>
+                                <!-- 7x4 Perfect Fixed Calendar Grid -->
+                                <g fill="#1e293b" stroke="#334155" stroke-width="1">
+                                    <rect x="50" y="50" width="26" height="16" rx="3"/><rect x="82" y="50" width="26" height="16" rx="3"/><rect x="114" y="50" width="26" height="16" rx="3"/><rect x="146" y="50" width="26" height="16" rx="3"/><rect x="178" y="50" width="26" height="16" rx="3"/><rect x="210" y="50" width="26" height="16" rx="3"/><rect x="242" y="50" width="26" height="16" rx="3"/>
+                                    <rect x="50" y="71" width="26" height="16" rx="3"/><rect x="82" y="71" width="26" height="16" rx="3"/><rect x="114" y="71" width="26" height="16" rx="3"/><rect x="146" y="71" width="26" height="16" rx="3" fill="#0891b2" stroke="#22d3ee"/><rect x="178" y="71" width="26" height="16" rx="3"/><rect x="210" y="71" width="26" height="16" rx="3"/><rect x="242" y="71" width="26" height="16" rx="3"/>
+                                    <rect x="50" y="92" width="26" height="16" rx="3"/><rect x="82" y="92" width="26" height="16" rx="3"/><rect x="114" y="92" width="26" height="16" rx="3"/><rect x="146" y="92" width="26" height="16" rx="3"/><rect x="178" y="92" width="26" height="16" rx="3"/><rect x="210" y="92" width="26" height="16" rx="3"/><rect x="242" y="92" width="26" height="16" rx="3"/>
+                                    <rect x="50" y="113" width="26" height="16" rx="3"/><rect x="82" y="113" width="26" height="16" rx="3"/><rect x="114" y="113" width="26" height="16" rx="3"/><rect x="146" y="113" width="26" height="16" rx="3"/><rect x="178" y="113" width="26" height="16" rx="3"/><rect x="210" y="113" width="26" height="16" rx="3"/><rect x="242" y="113" width="26" height="16" rx="3"/>
+                                </g>
+                            </svg>
+                            <span class="absolute top-3 right-3 font-mono text-[10px] px-2.5 py-1 rounded-full bg-cyan-500/20 text-cyan-300 border border-cyan-400/40 flex items-center gap-1">
+                                <span class="w-1.5 h-1.5 rounded-full bg-cyan-300 animate-pulse"></span> Live App
+                            </span>
+                        </div>
+
+                        <div class="p-6 space-y-3">
+                            <h3 class="font-display font-bold text-xl">13-Month Cotsworth Calendar</h3>
+                            <p class="text-sm leading-relaxed" style="color: var(--text-secondary);">
+                                Interactive web implementation of the International Fixed (13-Month Cotsworth) Calendar featuring 13 uniform 28-day months, custom Gregorian date conversion logic, and fluid responsive controls.
+                            </p>
+                            <div class="flex flex-wrap gap-1.5 font-mono text-[11px] pt-1">
+                                <span class="px-2 py-0.5 rounded border" style="border-color: var(--border-subtle); color: var(--accent-1);">Flutter Web</span>
+                                <span class="px-2 py-0.5 rounded border" style="border-color: var(--border-subtle); color: var(--text-secondary);">Dart</span>
+                                <span class="px-2 py-0.5 rounded border" style="border-color: var(--border-subtle); color: var(--text-secondary);">Date Algorithms</span>
+                                <span class="px-2 py-0.5 rounded border" style="border-color: var(--border-subtle); color: var(--text-secondary);">GitHub Pages</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6 pt-2 flex items-center gap-3">
+                        <a href="https://thepunisher569.github.io/cotsworth_calendar_app/" target="_blank" rel="noopener noreferrer"
+                           class="btn-glow-primary flex-1 inline-flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl font-mono text-xs">
+                            <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+                            <span>Launch Live App</span>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Project 3: Crypto Wallet Dashboard (LIVE) -->
+                <article class="project-card coder-card rounded-2xl flex flex-col justify-between" data-category="live">
+                    <div>
+                        <div class="h-44 relative overflow-hidden border-b flex items-center justify-center p-4"
+                             style="border-color: var(--border-subtle); background: linear-gradient(135deg, rgba(99,102,241,0.18), rgba(244,63,94,0.14));">
+                            <svg viewBox="0 0 320 150" class="w-full h-full max-w-[280px]" aria-hidden="true">
+                                <defs>
+                                    <linearGradient id="chartFill" x1="0" y1="0" x2="0" y2="1">
+                                        <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.45"/>
+                                        <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+                                    </linearGradient>
+                                </defs>
+                                <rect x="20" y="14" width="280" height="122" rx="12" fill="#0f172a" stroke="#6366f1" stroke-width="1.6"/>
+                                <text x="36" y="36" fill="#94a3b8" font-family="monospace" font-size="8">TOTAL PORTFOLIO BALANCE</text>
+                                <text x="36" y="56" fill="#f8fafc" font-family="monospace" font-size="15" font-weight="bold">$42,890.50</text>
+                                <rect x="216" y="34" width="68" height="20" rx="10" fill="#064e3b" stroke="#10b981" stroke-width="1"/>
+                                <text x="250" y="47" text-anchor="middle" fill="#34d399" font-family="monospace" font-size="8.5" font-weight="bold">+12.4%</text>
+                                <path d="M36 115 L76 98 L116 104 L156 80 L196 86 L236 66 L284 72 L284 124 L36 124 Z" fill="url(#chartFill)"/>
+                                <polyline points="36,115 76,98 116,104 156,80 196,86 236,66 284,72" fill="none" stroke="#22d3ee" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+                                <circle cx="236" cy="66" r="4" fill="#22d3ee"/>
+                            </svg>
+                            <span class="absolute top-3 right-3 font-mono text-[10px] px-2.5 py-1 rounded-full bg-cyan-500/20 text-cyan-300 border border-cyan-400/40 flex items-center gap-1">
+                                <span class="w-1.5 h-1.5 rounded-full bg-cyan-300 animate-pulse"></span> Live App
+                            </span>
+                        </div>
+
+                        <div class="p-6 space-y-3">
+                            <h3 class="font-display font-bold text-xl">Crypto Wallet Dashboard</h3>
+                            <p class="text-sm leading-relaxed" style="color: var(--text-secondary);">
+                                High-craft responsive cryptocurrency wallet UI engineered for multi-asset tracking, portfolio analytics, transaction cards, and sleek cross-platform web deployment.
+                            </p>
+                            <div class="flex flex-wrap gap-1.5 font-mono text-[11px] pt-1">
+                                <span class="px-2 py-0.5 rounded border" style="border-color: var(--border-subtle); color: var(--accent-1);">Flutter Web</span>
+                                <span class="px-2 py-0.5 rounded border" style="border-color: var(--border-subtle); color: var(--text-secondary);">FinTech UI</span>
+                                <span class="px-2 py-0.5 rounded border" style="border-color: var(--border-subtle); color: var(--text-secondary);">Responsive</span>
+                                <span class="px-2 py-0.5 rounded border" style="border-color: var(--border-subtle); color: var(--text-secondary);">GitHub Pages</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6 pt-2 flex items-center gap-3">
+                        <a href="https://thepunisher569.github.io/wallet_ui/deployment/web/" target="_blank" rel="noopener noreferrer"
+                           class="btn-glow-primary flex-1 inline-flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl font-mono text-xs">
+                            <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+                            <span>Launch Live App</span>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Project 4: Coal Value Optimizer (JSW Energy) -->
+                <article class="project-card coder-card rounded-2xl flex flex-col justify-between" data-category="mobile backend">
+                    <div>
+                        <div class="h-44 relative overflow-hidden border-b flex items-center justify-center p-4"
+                             style="border-color: var(--border-subtle); background: linear-gradient(135deg, rgba(245,158,11,0.14), rgba(34,211,238,0.14));">
+                            <svg viewBox="0 0 320 150" class="w-full h-full max-w-[280px]" aria-hidden="true">
+                                <rect x="24" y="18" width="272" height="114" rx="12" fill="#0f172a" stroke="#f59e0b" stroke-width="1.5"/>
+                                <text x="42" y="40" fill="#fbbf24" font-family="monospace" font-size="9.5" font-weight="bold">JSW ENERGY • VALUE OPTIMIZER</text>
+                                <!-- Comparison Bars -->
+                                <text x="42" y="64" fill="#94a3b8" font-family="monospace" font-size="8">Grade A</text>
+                                <rect x="92" y="55" width="165" height="12" rx="4" fill="#1e293b"/>
+                                <rect x="92" y="55" width="142" height="12" rx="4" fill="#10b981"/>
+                                <text x="42" y="86" fill="#94a3b8" font-family="monospace" font-size="8">Grade B</text>
+                                <rect x="92" y="77" width="165" height="12" rx="4" fill="#1e293b"/>
+                                <rect x="92" y="77" width="110" height="12" rx="4" fill="#22d3ee"/>
+                                <text x="42" y="108" fill="#94a3b8" font-family="monospace" font-size="8">Grade C</text>
+                                <rect x="92" y="99" width="165" height="12" rx="4" fill="#1e293b"/>
+                                <rect x="92" y="99" width="78" height="12" rx="4" fill="#6366f1"/>
+                            </svg>
+                            <span class="absolute top-3 right-3 font-mono text-[10px] px-2.5 py-1 rounded-full bg-amber-500/20 text-amber-300 border border-amber-400/40">Enterprise</span>
+                        </div>
+                        <div class="p-6 space-y-3">
+                            <h3 class="font-display font-bold text-xl">Coal Value Optimizer (JSW)</h3>
+                            <p class="text-sm leading-relaxed" style="color: var(--text-secondary);">
+                                Enterprise optimization web app engineered at ECGIT for JSW Energy. Evaluates multi-condition coal metrics under Clean Architecture with BLoC state management and JWT-secured APIs.
+                            </p>
+                            <div class="flex flex-wrap gap-1.5 font-mono text-[11px] pt-1">
+                                <span class="px-2 py-0.5 rounded border" style="border-color: var(--border-subtle); color: var(--accent-1);">Clean Architecture</span>
+                                <span class="px-2 py-0.5 rounded border" style="border-color: var(--border-subtle); color: var(--text-secondary);">BLoC</span>
+                                <span class="px-2 py-0.5 rounded border" style="border-color: var(--border-subtle); color: var(--text-secondary);">JWT</span>
+                                <span class="px-2 py-0.5 rounded border" style="border-color: var(--border-subtle); color: var(--text-secondary);">REST CRUD</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6 pt-2">
+                        <span class="inline-flex items-center gap-1.5 font-mono text-xs" style="color: var(--text-muted);">
+                            <i data-lucide="shield-check" class="w-3.5 h-3.5"></i> Client Enterprise Deployment
+                        </span>
+                    </div>
+                </article>
+
+                <!-- Project 5: ChannelKonnect -->
+                <article class="project-card coder-card rounded-2xl flex flex-col justify-between" data-category="mobile">
+                    <div>
+                        <div class="h-44 relative overflow-hidden border-b flex items-center justify-center p-4"
+                             style="border-color: var(--border-subtle); background: linear-gradient(135deg, rgba(14,165,233,0.14), rgba(168,85,247,0.16));">
+                            <svg viewBox="0 0 320 150" class="w-full h-full max-w-[280px]" aria-hidden="true">
+                                <rect x="30" y="18" width="110" height="114" rx="12" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5"/>
+                                <rect x="42" y="34" width="86" height="36" rx="6" fill="#1e293b"/>
+                                <rect x="42" y="78" width="54" height="8" rx="4" fill="#38bdf8"/>
+                                <rect x="42" y="94" width="86" height="8" rx="4" fill="#334155"/>
+                                <rect x="42" y="108" width="66" height="14" rx="5" fill="#0ea5e9"/>
+
+                                <rect x="158" y="26" width="132" height="98" rx="12" fill="#0f172a" stroke="#a855f7" stroke-width="1.5"/>
+                                <text x="224" y="54" text-anchor="middle" fill="#c084fc" font-family="monospace" font-size="9.5" font-weight="bold">ChannelKonnect</text>
+                                <text x="224" y="72" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="8">Multi-Role Commerce</text>
+                                <rect x="176" y="86" width="96" height="22" rx="6" fill="#3b0764" stroke="#a855f7" stroke-width="1"/>
+                                <text x="224" y="100" text-anchor="middle" fill="#e9d5ff" font-family="monospace" font-size="8">REST Web Services</text>
+                            </svg>
+                            <span class="absolute top-3 right-3 font-mono text-[10px] px-2.5 py-1 rounded-full bg-purple-500/20 text-purple-300 border border-purple-400/40">E-Commerce</span>
+                        </div>
+                        <div class="p-6 space-y-3">
+                            <h3 class="font-display font-bold text-xl">ChannelKonnect</h3>
+                            <p class="text-sm leading-relaxed" style="color: var(--text-secondary);">
+                                Cross-platform multi-user E-Commerce application built at Nowapps Technologies featuring dynamic user roles, Material UI components, and full RESTful web service integrations.
+                            </p>
+                            <div class="flex flex-wrap gap-1.5 font-mono text-[11px] pt-1">
+                                <span class="px-2 py-0.5 rounded border" style="border-color: var(--border-subtle); color: var(--accent-1);">Flutter</span>
+                                <span class="px-2 py-0.5 rounded border" style="border-color: var(--border-subtle); color: var(--text-secondary);">Web Services</span>
+                                <span class="px-2 py-0.5 rounded border" style="border-color: var(--border-subtle); color: var(--text-secondary);">Material UI</span>
+                                <span class="px-2 py-0.5 rounded border" style="border-color: var(--border-subtle); color: var(--text-secondary);">Figma</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6 pt-2">
+                        <span class="inline-flex items-center gap-1.5 font-mono text-xs" style="color: var(--text-muted);">
+                            <i data-lucide="shopping-bag" class="w-3.5 h-3.5"></i> Nowapps Technologies Pvt Ltd
+                        </span>
+                    </div>
+                </article>
+
+                <!-- Project 6: Badli Workforce App -->
+                <article class="project-card coder-card rounded-2xl flex flex-col justify-between" data-category="mobile live">
+                    <div>
+                        <div class="h-44 relative overflow-hidden border-b flex items-center justify-center p-4"
+                             style="border-color: var(--border-subtle); background: linear-gradient(135deg, rgba(16,185,129,0.16), rgba(34,211,238,0.12));">
+                            <svg viewBox="0 0 320 150" class="w-full h-full max-w-[280px]" aria-hidden="true">
+                                <rect x="108" y="10" width="104" height="130" rx="16" fill="#0f172a" stroke="#10b981" stroke-width="1.8"/>
+                                <rect x="142" y="18" width="36" height="4" rx="2" fill="#334155"/>
+                                <text x="160" y="46" text-anchor="middle" fill="#34d399" font-family="monospace" font-size="11" font-weight="bold">BADLI</text>
+                                <rect x="122" y="58" width="76" height="22" rx="6" fill="#064e3b"/>
+                                <text x="160" y="72" text-anchor="middle" fill="#a7f3d0" font-family="monospace" font-size="7.5">Shift Scheduler</text>
+                                <rect x="122" y="88" width="76" height="22" rx="6" fill="#1e293b"/>
+                                <text x="160" y="102" text-anchor="middle" fill="#cbd5e1" font-family="monospace" font-size="7.5">EN / اردو i18n</text>
+                                <circle cx="160" cy="126" r="5" fill="#10b981"/>
+                            </svg>
+                            <span class="absolute top-3 right-3 font-mono text-[10px] px-2.5 py-1 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-400/40">Play Store</span>
+                        </div>
+                        <div class="p-6 space-y-3">
+                            <h3 class="font-display font-bold text-xl">Badli — Workforce Platform</h3>
+                            <p class="text-sm leading-relaxed" style="color: var(--text-secondary);">
+                                Published Android app connecting Power Loom industry laborers with owners via shift scheduling logic, Firebase Phone/Google Auth, Firestore + Hive offline sync, and Urdu localization.
+                            </p>
+                            <div class="flex flex-wrap gap-1.5 font-mono text-[11px] pt-1">
+                                <span class="px-2 py-0.5 rounded border" style="border-color: var(--border-subtle); color: var(--accent-1);">Flutter</span>
+                                <span class="px-2 py-0.5 rounded border" style="border-color: var(--border-subtle); color: var(--text-secondary);">Firebase</span>
+                                <span class="px-2 py-0.5 rounded border" style="border-color: var(--border-subtle); color: var(--text-secondary);">Hive &amp; Firestore</span>
+                                <span class="px-2 py-0.5 rounded border" style="border-color: var(--border-subtle); color: var(--text-secondary);">Urdu i18n</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6 pt-2">
+                        <a href="https://www.inerton.in" target="_blank" rel="noopener noreferrer"
+                           class="btn-glow-secondary w-full inline-flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl font-mono text-xs">
+                            <i data-lucide="globe" class="w-3.5 h-3.5"></i>
+                            <span>Visit inerton.in</span>
+                        </a>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Live Cached GitHub Repositories Feed (30-Min LocalStorage Cache) -->
+            <div class="coder-card rounded-2xl p-6 space-y-4">
+                <div class="flex flex-wrap items-center justify-between gap-3">
+                    <div class="flex items-center gap-2.5">
+                        <i data-lucide="git-branch" class="w-5 h-5" style="color: var(--accent-1);"></i>
+                        <h3 class="font-display font-bold text-lg">Live GitHub Feed <span class="font-mono text-xs font-normal" style="color: var(--text-secondary);">@thepunisher569</span></h3>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <span id="cache-status-badge" class="font-mono text-[11px] px-2.5 py-1 rounded-full border"
+                              style="background: rgba(var(--glow-rgb), 0.08); border-color: var(--border-subtle); color: var(--text-secondary);">
+                            Syncing GitHub...
+                        </span>
+                        <button id="refresh-github-btn" type="button" title="Force refresh GitHub cache"
+                                class="p-2 rounded-lg border transition-colors hover:border-cyan-400 cursor-pointer"
+                                style="border-color: var(--border-subtle); color: var(--text-secondary);">
+                            <i data-lucide="refresh-cw" class="w-3.5 h-3.5"></i>
+                        </button>
+                    </div>
+                </div>
+                <div id="github-repos-container" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+                    <!-- Populated via cached GitHub REST API with graceful fallback -->
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================================================================
+             SECTION 5: EDUCATION & CREDENTIALS (Landscape Split)
+             ================================================================== -->
+        <section id="education" class="reveal space-y-8 scroll-mt-28">
+            <div>
+                <p class="font-mono text-xs uppercase tracking-widest mb-1.5" style="color: var(--accent-1);">// 05. Academic Foundation</p>
+                <h2 class="font-display text-3xl sm:text-4xl font-bold tracking-tight">Education</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Education 1: CDAC IACSD -->
+                <article class="coder-card rounded-2xl p-6 sm:p-7 flex flex-col justify-between space-y-4">
+                    <div class="flex items-start justify-between gap-4">
+                        <div class="w-12 h-12 rounded-2xl flex items-center justify-center border shrink-0"
+                             style="background: rgba(var(--glow-rgb), 0.12); border-color: var(--border-glow); color: var(--accent-1);">
+                            <i data-lucide="award" class="w-6 h-6"></i>
+                        </div>
+                        <span class="font-mono text-xs font-bold px-3 py-1 rounded-full border"
+                              style="background: rgba(16, 185, 129, 0.14); border-color: rgba(16, 185, 129, 0.4); color: var(--accent-3);">
+                            2026 &bull; 83%
+                        </span>
+                    </div>
+                    <div>
+                        <h3 class="font-display text-xl font-bold">IACSD, Akurdi</h3>
+                        <p class="font-mono text-sm font-medium mt-1" style="color: var(--accent-1);">CDAC Advanced Computing (PGCPAC / PG-DAC)</p>
+                        <p class="text-sm mt-2 leading-relaxed" style="color: var(--text-secondary);">
+                            Intensive postgraduate computing specialization focused on Enterprise Java, Spring Boot, Microservices, Web Technologies, Database Management, Cloud &amp; Software Engineering.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- Education 2: Pune University -->
+                <article class="coder-card rounded-2xl p-6 sm:p-7 flex flex-col justify-between space-y-4">
+                    <div class="flex items-start justify-between gap-4">
+                        <div class="w-12 h-12 rounded-2xl flex items-center justify-center border shrink-0"
+                             style="background: rgba(var(--glow-rgb-2), 0.14); border-color: var(--border-glow); color: var(--accent-2);">
+                            <i data-lucide="graduation-cap" class="w-6 h-6"></i>
+                        </div>
+                        <span class="font-mono text-xs font-bold px-3 py-1 rounded-full border"
+                              style="background: rgba(var(--glow-rgb), 0.1); border-color: var(--border-glow); color: var(--accent-1);">
+                            2017 — 2021 &bull; 7.6 CGPA
+                        </span>
+                    </div>
+                    <div>
+                        <h3 class="font-display text-xl font-bold">Pune University</h3>
+                        <p class="font-mono text-sm font-medium mt-1" style="color: var(--accent-2);">Bachelor of Computer Engineering</p>
+                        <p class="text-sm mt-2 leading-relaxed" style="color: var(--text-secondary);">
+                            Strong academic foundation in Data Structures &amp; Algorithms, Operating Systems, Computer Networks, Object-Oriented Programming, and Distributed Systems.
+                        </p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ==================================================================
+             SECTION 6: GLOWING LANDSCAPE CONTACT CARD
+             ================================================================== -->
+        <section id="contact" class="reveal scroll-mt-28">
+            <div class="coder-card rounded-3xl p-6 sm:p-10 border relative overflow-hidden"
+                 style="border-color: var(--border-glow); box-shadow: 0 0 50px -15px rgba(var(--glow-rgb), 0.25);">
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+
+                    <!-- Left Column: Direct Contact Details + One-Click Copy -->
+                    <div class="lg:col-span-5 space-y-6">
+                        <div>
+                            <p class="font-mono text-xs uppercase tracking-widest mb-1.5" style="color: var(--accent-1);">// 06. Let's Connect</p>
+                            <h2 class="font-display text-3xl sm:text-4xl font-bold tracking-tight">Contact Card</h2>
+                            <p class="text-sm mt-2.5 leading-relaxed" style="color: var(--text-secondary);">
+                                Looking for a dedicated Software Engineer skilled in Java, Spring Boot, Cloud, or Flutter? Reach out directly or drop a quick message.
+                            </p>
+                        </div>
+
+                        <!-- Interactive Contact Rows -->
+                        <div class="space-y-3">
+                            <!-- Email Row -->
+                            <div class="flex items-center justify-between gap-3 p-3.5 rounded-2xl border transition-all hover:border-cyan-400/50"
+                                 style="background: var(--bg-secondary); border-color: var(--border-subtle);">
+                                <div class="flex items-center gap-3 min-w-0">
+                                    <div class="w-10 h-10 rounded-xl flex items-center justify-center shrink-0"
+                                         style="background: rgba(var(--glow-rgb), 0.14); color: var(--accent-1);">
+                                        <i data-lucide="mail" class="w-4 h-4"></i>
+                                    </div>
+                                    <div class="min-w-0">
+                                        <div class="font-mono text-[10px] uppercase" style="color: var(--text-muted);">Email</div>
+                                        <a href="mailto:aatifmo635@outlook.com" class="font-mono text-xs sm:text-sm font-medium truncate block hover:underline" style="color: var(--text-primary);">aatifmo635@outlook.com</a>
+                                    </div>
+                                </div>
+                                <button type="button" data-copy="aatifmo635@outlook.com" title="Copy Email"
+                                        class="copy-btn p-2.5 rounded-xl border transition-all hover:scale-105 cursor-pointer shrink-0"
+                                        style="border-color: var(--border-subtle); color: var(--accent-1);">
+                                    <i data-lucide="copy" class="w-4 h-4"></i>
+                                </button>
+                            </div>
+
+                            <!-- Phone Row -->
+                            <div class="flex items-center justify-between gap-3 p-3.5 rounded-2xl border transition-all hover:border-cyan-400/50"
+                                 style="background: var(--bg-secondary); border-color: var(--border-subtle);">
+                                <div class="flex items-center gap-3 min-w-0">
+                                    <div class="w-10 h-10 rounded-xl flex items-center justify-center shrink-0"
+                                         style="background: rgba(16, 185, 129, 0.14); color: var(--accent-3);">
+                                        <i data-lucide="phone" class="w-4 h-4"></i>
+                                    </div>
+                                    <div class="min-w-0">
+                                        <div class="font-mono text-[10px] uppercase" style="color: var(--text-muted);">Phone / WhatsApp</div>
+                                        <a href="tel:+917972713568" class="font-mono text-xs sm:text-sm font-medium truncate block hover:underline" style="color: var(--text-primary);">+91-7972713568</a>
+                                    </div>
+                                </div>
+                                <button type="button" data-copy="+91-7972713568" title="Copy Phone"
+                                        class="copy-btn p-2.5 rounded-xl border transition-all hover:scale-105 cursor-pointer shrink-0"
+                                        style="border-color: var(--border-subtle); color: var(--accent-3);">
+                                    <i data-lucide="copy" class="w-4 h-4"></i>
+                                </button>
+                            </div>
+
+                            <!-- Location Row -->
+                            <div class="flex items-center gap-3 p-3.5 rounded-2xl border"
+                                 style="background: var(--bg-secondary); border-color: var(--border-subtle);">
+                                <div class="w-10 h-10 rounded-xl flex items-center justify-center shrink-0"
+                                     style="background: rgba(var(--glow-rgb-2), 0.14); color: var(--accent-2);">
+                                    <i data-lucide="map-pin" class="w-4 h-4"></i>
+                                </div>
+                                <div>
+                                    <div class="font-mono text-[10px] uppercase" style="color: var(--text-muted);">Location</div>
+                                    <div class="font-mono text-xs sm:text-sm font-medium" style="color: var(--text-primary);">Nashik, Maharashtra, India</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Social Links Row -->
+                        <div class="grid grid-cols-2 gap-3 pt-1">
+                            <a href="https://www.linkedin.com/in/momin-aatif" target="_blank" rel="noopener noreferrer"
+                               class="btn-glow-secondary flex items-center justify-center gap-2 py-3 px-4 rounded-xl font-mono text-xs">
+                                <i data-lucide="linkedin" class="w-4 h-4" style="color: var(--accent-1);"></i>
+                                <span>LinkedIn</span>
+                            </a>
+                            <a href="https://www.github.com/thepunisher569" target="_blank" rel="noopener noreferrer"
+                               class="btn-glow-secondary flex items-center justify-center gap-2 py-3 px-4 rounded-xl font-mono text-xs">
+                                <i data-lucide="github" class="w-4 h-4" style="color: var(--accent-1);"></i>
+                                <span>GitHub</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Right Column: Quick Message Composer -->
+                    <div class="lg:col-span-7 p-6 sm:p-7 rounded-2xl border"
+                         style="background: var(--bg-secondary); border-color: var(--border-subtle);">
+                        <div class="flex items-center justify-between mb-5">
+                            <h3 class="font-display font-bold text-lg flex items-center gap-2">
+                                <i data-lucide="send" class="w-4 h-4" style="color: var(--accent-1);"></i>
+                                <span>Send a Direct Message</span>
+                            </h3>
+                            <span class="font-mono text-[11px]" style="color: var(--accent-3);">Fast Response</span>
+                        </div>
+
+                        <form id="contact-form" class="space-y-4">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label for="sender-name" class="block font-mono text-xs mb-1.5" style="color: var(--text-secondary);">Your Name</label>
+                                    <input id="sender-name" type="text" required placeholder="Recruiter / Hiring Manager"
+                                           class="w-full px-4 py-3 rounded-xl border text-sm focus:outline-none transition-colors"
+                                           style="background: var(--bg-primary); border-color: var(--border-subtle); color: var(--text-primary);" />
+                                </div>
+                                <div>
+                                    <label for="sender-email" class="block font-mono text-xs mb-1.5" style="color: var(--text-secondary);">Your Email</label>
+                                    <input id="sender-email" type="email" required placeholder="you@company.com"
+                                           class="w-full px-4 py-3 rounded-xl border text-sm focus:outline-none transition-colors"
+                                           style="background: var(--bg-primary); border-color: var(--border-subtle); color: var(--text-primary);" />
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="sender-subject" class="block font-mono text-xs mb-1.5" style="color: var(--text-secondary);">Role / Subject</label>
+                                <input id="sender-subject" type="text" required placeholder="Software Engineer Opportunity"
+                                       class="w-full px-4 py-3 rounded-xl border text-sm focus:outline-none transition-colors"
+                                       style="background: var(--bg-primary); border-color: var(--border-subtle); color: var(--text-primary);" />
+                            </div>
+
+                            <div>
+                                <label for="sender-message" class="block font-mono text-xs mb-1.5" style="color: var(--text-secondary);">Message</label>
+                                <textarea id="sender-message" rows="4" required placeholder="Hi Aatif, we'd love to discuss an engineering opportunity..."
+                                          class="w-full px-4 py-3 rounded-xl border text-sm focus:outline-none transition-colors resize-none"
+                                          style="background: var(--bg-primary); border-color: var(--border-subtle); color: var(--text-primary);"></textarea>
+                            </div>
+
+                            <div class="flex flex-wrap items-center justify-between gap-3 pt-1">
+                                <span class="font-mono text-[11px]" style="color: var(--text-muted);">Opens your mail client &amp; copies summary</span>
+                                <button type="submit" class="btn-glow-primary inline-flex items-center gap-2 px-6 py-3 rounded-xl font-mono text-xs cursor-pointer">
+                                    <i data-lucide="sparkles" class="w-4 h-4"></i>
+                                    <span>Transmit Message</span>
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ======================================================================
+         FOOTER
+         ====================================================================== -->
+    <footer class="relative z-10 border-t py-8 px-4 sm:px-6" style="border-color: var(--border-subtle); background: var(--bg-secondary);">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 font-mono text-xs" style="color: var(--text-secondary);">
+            <div class="flex items-center gap-2">
+                <span style="color: var(--accent-1);">&lt;AM/&gt;</span>
+                <span>Crafted by <strong style="color: var(--text-primary);">Aatif Momin</strong> &bull; thepunisher569.github.io</span>
+            </div>
+            <div class="flex items-center gap-4">
+                <a href="#top" class="hover:underline inline-flex items-center gap-1" style="color: var(--accent-1);">
+                    <i data-lucide="arrow-up" class="w-3.5 h-3.5"></i> Back to Top
+                </a>
+                <span>&copy; <span id="footer-year">2026</span></span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification Container (Replaces alert()) -->
+    <div id="toast-container" aria-live="polite" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2 max-w-sm"></div>
+
+    <!-- ======================================================================
+         CLIENT-SIDE INTERACTIVITY, CACHING, TERMINAL & CANVAS ENGINE
+         ====================================================================== -->
+    <script>
+        'use strict';
+
+        /* --------------------------------------------------------------------
+           1. THEME ENGINE (Persisted in localStorage)
+           -------------------------------------------------------------------- */
+        const THEMES = ['cyber', 'emerald', 'synth', 'light'];
+        const THEME_LABELS = { cyber: 'Cyber', emerald: 'Matrix', synth: 'Synth', light: 'Light' };
+
+        function applyTheme(themeName) {
+            const safeTheme = THEMES.includes(themeName) ? themeName : 'cyber';
+            document.documentElement.setAttribute('data-theme', safeTheme);
+            const labelEl = document.getElementById('theme-label');
+            if (labelEl) labelEl.textContent = THEME_LABELS[safeTheme];
+            try {
+                localStorage.setItem('aatif_portfolio_theme', safeTheme);
+            } catch (err) {
+                // Ignore storage quota / privacy mode errors
+            }
+        }
+
+        function initThemeSwitcher() {
+            let saved = 'cyber';
+            try {
+                saved = localStorage.getItem('aatif_portfolio_theme') || 'cyber';
+            } catch (err) {
+                saved = 'cyber';
+            }
+            applyTheme(saved);
+
+            const btn = document.getElementById('theme-cycle-btn');
+            if (btn) {
+                btn.addEventListener('click', () => {
+                    const current = document.documentElement.getAttribute('data-theme') || 'cyber';
+                    const next = THEMES[(THEMES.indexOf(current) + 1) % THEMES.length];
+                    applyTheme(next);
+                    showToast(`Theme switched to ${THEME_LABELS[next]}`, 'palette');
+                });
+            }
+        }
+
+        /* --------------------------------------------------------------------
+           2. TOAST NOTIFICATION SYSTEM (Zero alert() / confirm())
+           -------------------------------------------------------------------- */
+        function showToast(message, iconName = 'check-circle-2') {
+            const container = document.getElementById('toast-container');
+            if (!container) return;
+
+            const toast = document.createElement('div');
+            toast.className = 'toast-enter flex items-center gap-2.5 px-4 py-3 rounded-xl border shadow-2xl font-mono text-xs';
+            toast.style.cssText = 'background: var(--bg-secondary); border-color: var(--border-glow); color: var(--text-primary); backdrop-filter: blur(14px);';
+            toast.innerHTML = `<i data-lucide="${iconName}" class="w-4 h-4 shrink-0" style="color: var(--accent-1);"></i><span>${escapeHTML(message)}</span>`;
+            container.appendChild(toast);
+
+            if (window.lucide) lucide.createIcons({ nodes: [toast] });
+
+            setTimeout(() => {
+                toast.style.opacity = '0';
+                toast.style.transform = 'translateY(10px)';
+                toast.style.transition = 'all 0.25s ease';
+                setTimeout(() => toast.remove(), 260);
+            }, 3000);
+        }
+
+        function escapeHTML(str) {
+            return String(str).replace(/[&<>"']/g, (ch) => ({
+                '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+            }[ch]));
+        }
+
+        /* --------------------------------------------------------------------
+           3. HERO TYPEWRITER ANIMATION
+           -------------------------------------------------------------------- */
+        function initTypewriter() {
+            const el = document.getElementById('typewriter-text');
+            if (!el) return;
+
+            const roles = [
+                'Software Engineer',
+                'Java & Spring Boot Backend Dev',
+                'Flutter Cross-Platform Architect',
+                'Cloud & Distributed Systems Builder'
+            ];
+
+            let roleIdx = 0;
+            let charIdx = roles[0].length;
+            let deleting = false;
+
+            function tick() {
+                const currentRole = roles[roleIdx];
+                if (!deleting) {
+                    el.textContent = currentRole.slice(0, charIdx + 1);
+                    charIdx++;
+                    if (charIdx === currentRole.length) {
+                        deleting = true;
+                        setTimeout(tick, 1800);
+                        return;
+                    }
+                    setTimeout(tick, 58);
+                } else {
+                    el.textContent = currentRole.slice(0, charIdx - 1);
+                    charIdx--;
+                    if (charIdx === 0) {
+                        deleting = false;
+                        roleIdx = (roleIdx + 1) % roles.length;
+                        setTimeout(tick, 320);
+                        return;
+                    }
+                    setTimeout(tick, 34);
+                }
+            }
+
+            setTimeout(() => { deleting = true; tick(); }, 1800);
+        }
+
+        /* --------------------------------------------------------------------
+           4. INTERACTIVE DEVELOPER TERMINAL
+           -------------------------------------------------------------------- */
+        function initTerminal() {
+            const output = document.getElementById('terminal-output');
+            const form = document.getElementById('terminal-form');
+            const input = document.getElementById('terminal-input');
+            if (!output || !form || !input) return;
+
+            const COMMANDS = {
+                help: 'Available commands: whoami, skills, projects, exp, edu, contact, clear',
+                whoami: 'Aatif Momin (@thepunisher569) — Software Engineer | 2+ yrs exp | Nashik, India.',
+                skills: 'Java, Spring Boot, Spring Security, Flutter, Dart, Python, C/C++, Go, Docker, Kubernetes, AWS/Azure/GCP, MySQL, MongoDB.',
+                projects: '1. Rent-A-Furniture (Spring Boot + React + Docker) | 2. 13-Month Cotsworth Calendar (Live) | 3. Crypto Wallet Dashboard (Live) | 4. Coal Value Optimizer (JSW) | 5. ChannelKonnect | 6. Badli (Play Store).',
+                exp: 'Nowapps (Flutter Dev) -> ECGIT / JSW Energy (Flutter Web Dev) -> Amdocs (Associate Software Engineer) -> Inerton (Flutter Intern).',
+                edu: 'CDAC Advanced Computing, IACSD Akurdi (2026, 83%) | B.E. Computer Engineering, Pune University (2017-2021, 7.6 CGPA).',
+                contact: 'Email: aatifmo635@outlook.com | Phone: +91-7972713568 | LinkedIn: linkedin.com/in/momin-aatif'
+            };
+
+            function runCommand(rawCmd) {
+                const cmd = rawCmd.trim().toLowerCase();
+                if (!cmd) return;
+
+                if (cmd === 'clear') {
+                    output.innerHTML = '<div class="text-slate-400 text-[11px]">Terminal cleared. Type <span class="text-cyan-300">help</span> to inspect profile.</div>';
+                    return;
+                }
+
+                const cmdLine = document.createElement('div');
+                cmdLine.innerHTML = `<span class="text-emerald-400">aatif@dev</span>:<span class="text-cyan-400">~</span>$ <span class="text-slate-100">${escapeHTML(cmd)}</span>`;
+                output.appendChild(cmdLine);
+
+                const resLine = document.createElement('div');
+                if (COMMANDS[cmd]) {
+                    resLine.className = 'text-cyan-200/90 pl-2 border-l-2 border-cyan-500/40';
+                    resLine.textContent = COMMANDS[cmd];
+                } else {
+                    resLine.className = 'text-rose-300 pl-2';
+                    resLine.textContent = `zsh: command not found: ${cmd}. Try 'help'.`;
+                }
+                output.appendChild(resLine);
+                output.scrollTop = output.scrollHeight;
+            }
+
+            form.addEventListener('submit', (e) => {
+                e.preventDefault();
+                runCommand(input.value);
+                input.value = '';
+            });
+
+            document.querySelectorAll('.term-chip').forEach((chip) => {
+                chip.addEventListener('click', () => {
+                    runCommand(chip.getAttribute('data-cmd') || '');
+                });
+            });
+        }
+
+        /* --------------------------------------------------------------------
+           5. PROJECT FILTERING & CARD SPOTLIGHT GLOW
+           -------------------------------------------------------------------- */
+        function initProjectsAndSpotlight() {
+            const pills = document.querySelectorAll('.filter-pill');
+            const cards = document.querySelectorAll('.project-card');
+
+            pills.forEach((pill) => {
+                pill.addEventListener('click', () => {
+                    pills.forEach((p) => p.classList.remove('active'));
+                    pill.classList.add('active');
+                    const filter = pill.getAttribute('data-filter');
+
+                    cards.forEach((card) => {
+                        const cats = (card.getAttribute('data-category') || '').split(' ');
+                        const match = filter === 'all' || cats.includes(filter);
+                        card.style.display = match ? 'flex' : 'none';
+                    });
+                });
+            });
+
+            // Mouse-tracking radial glow on cards
+            document.querySelectorAll('.coder-card').forEach((card) => {
+                card.addEventListener('mousemove', (e) => {
+                    const rect = card.getBoundingClientRect();
+                    card.style.setProperty('--mx', `${e.clientX - rect.left}px`);
+                    card.style.setProperty('--my', `${e.clientY - rect.top}px`);
+                });
+            });
+        }
+
+        /* --------------------------------------------------------------------
+           6. CACHED GITHUB API INTEGRATION (30-Min TTL Cache + Offline Fallback)
+           -------------------------------------------------------------------- */
+        const GH_CACHE_KEY = 'aatif_github_repos_v1';
+        const GH_CACHE_TTL_MS = 30 * 60 * 1000; // 30 minutes
+
+        const FALLBACK_REPOS = [
+            {
+                name: 'cotsworth_calendar_app',
+                description: '13-month International Fixed Cotsworth Calendar live Flutter Web application.',
+                language: 'Dart',
+                stargazers_count: 1,
+                html_url: 'https://github.com/thepunisher569/cotsworth_calendar_app'
+            },
+            {
+                name: 'wallet_ui',
+                description: 'Modern Crypto Wallet Dashboard UI deployed on GitHub Pages.',
+                language: 'Dart',
+                stargazers_count: 1,
+                html_url: 'https://github.com/thepunisher569/wallet_ui'
+            },
+            {
+                name: 'thepunisher569.github.io',
+                description: 'Personal developer portfolio and interactive software engineering showcase.',
+                language: 'HTML',
+                stargazers_count: 1,
+                html_url: 'https://github.com/thepunisher569/thepunisher569.github.io'
+            }
+        ];
+
+        function renderGitHubRepos(repos, statusText) {
+            const container = document.getElementById('github-repos-container');
+            const badge = document.getElementById('cache-status-badge');
+            const countEl = document.getElementById('github-repo-count');
+            if (!container) return;
+
+            if (badge) badge.textContent = statusText;
+            if (countEl && repos.length) countEl.textContent = `${repos.length}+`;
+
+            container.innerHTML = repos.slice(0, 6).map((repo) => `
+                <a href="${escapeHTML(repo.html_url)}" target="_blank" rel="noopener noreferrer"
+                   class="p-4 rounded-xl border transition-all hover:border-cyan-400/60 flex flex-col justify-between gap-2 group"
+                   style="background: var(--bg-secondary); border-color: var(--border-subtle);">
+                    <div class="flex items-center justify-between gap-2">
+                        <span class="font-mono text-xs font-semibold truncate group-hover:underline" style="color: var(--accent-1);">${escapeHTML(repo.name)}</span>
+                        <i data-lucide="arrow-up-right" class="w-3.5 h-3.5 shrink-0" style="color: var(--text-muted);"></i>
+                    </div>
+                    <p class="text-xs line-clamp-2" style="color: var(--text-secondary);">${escapeHTML(repo.description || 'Software engineering repository by Aatif Momin.')}</p>
+                    <div class="flex items-center justify-between font-mono text-[10px] pt-1" style="color: var(--text-muted);">
+                        <span>${escapeHTML(repo.language || 'Code')}</span>
+                        <span class="inline-flex items-center gap-1"><i data-lucide="star" class="w-3 h-3"></i> ${Number(repo.stargazers_count || 0)}</span>
+                    </div>
+                </a>
+            `).join('');
+
+            if (window.lucide) lucide.createIcons({ nodes: [container] });
+        }
+
+        async function loadGitHubRepos(forceRefresh = false) {
+            try {
+                if (!forceRefresh) {
+                    const cachedRaw = localStorage.getItem(GH_CACHE_KEY);
+                    if (cachedRaw) {
+                        const cached = JSON.parse(cachedRaw);
+                        if (Date.now() - cached.timestamp < GH_CACHE_TTL_MS && Array.isArray(cached.repos) && cached.repos.length) {
+                            renderGitHubRepos(cached.repos, 'Cached (30m TTL)');
+                            return;
+                        }
+                    }
+                }
+
+                const resp = await fetch('https://api.github.com/users/thepunisher569/repos?sort=updated&per_page=6', {
+                    headers: { 'Accept': 'application/vnd.github+json' }
+                });
+                if (!resp.ok) throw new Error('GitHub API limit');
+                const data = await resp.json();
+                if (!Array.isArray(data) || !data.length) throw new Error('Empty repo list');
+
+                try {
+                    localStorage.setItem(GH_CACHE_KEY, JSON.stringify({ timestamp: Date.now(), repos: data }));
+                } catch (storageErr) {
+                    // Ignore storage error
+                }
+                renderGitHubRepos(data, 'Live • Cached');
+            } catch (err) {
+                renderGitHubRepos(FALLBACK_REPOS, 'Offline Cache Mode');
+            }
+        }
+
+        /* --------------------------------------------------------------------
+           7. CONTACT CARD COPY & MESSAGE DISPATCH
+           -------------------------------------------------------------------- */
+        function initContactControls() {
+            // Copy buttons
+            document.querySelectorAll('.copy-btn').forEach((btn) => {
+                btn.addEventListener('click', async () => {
+                    const value = btn.getAttribute('data-copy') || '';
+                    try {
+                        await navigator.clipboard.writeText(value);
+                        showToast(`Copied: ${value}`, 'check');
+                    } catch (err) {
+                        showToast(`Contact: ${value}`, 'info');
+                    }
+                });
+            });
+
+            // Contact form -> builds mailto & copies formatted text
+            const form = document.getElementById('contact-form');
+            if (form) {
+                form.addEventListener('submit', async (e) => {
+                    e.preventDefault();
+                    const name = document.getElementById('sender-name').value.trim();
+                    const email = document.getElementById('sender-email').value.trim();
+                    const subject = document.getElementById('sender-subject').value.trim();
+                    const message = document.getElementById('sender-message').value.trim();
+
+                    const fullBody = `Hi Aatif,\n\n${message}\n\nBest regards,\n${name} (${email})`;
+                    try {
+                        await navigator.clipboard.writeText(fullBody);
+                    } catch (err) {
+                        // Clipboard optional
+                    }
+
+                    const mailtoUrl = `mailto:aatifmo635@outlook.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(fullBody)}`;
+                    showToast('Message copied & opening your email app!', 'send');
+                    window.location.href = mailtoUrl;
+                    form.reset();
+                });
+            }
+        }
+
+        /* --------------------------------------------------------------------
+           8. MOBILE MENU, SCROLL PROGRESS & REVEAL ANIMATIONS
+           -------------------------------------------------------------------- */
+        function initNavigationAndScroll() {
+            const menuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+
+            if (menuBtn && mobileMenu) {
+                menuBtn.addEventListener('click', () => {
+                    mobileMenu.classList.toggle('hidden');
+                });
+                document.querySelectorAll('.mobile-nav-link').forEach((link) => {
+                    link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+                });
+            }
+
+            // Scroll progress bar
+            const progressBar = document.getElementById('scroll-progress');
+            window.addEventListener('scroll', () => {
+                const scrollTop = window.scrollY;
+                const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+                const pct = docHeight > 0 ? Math.min(100, (scrollTop / docHeight) * 100) : 0;
+                if (progressBar) progressBar.style.width = `${pct}%`;
+            }, { passive: true });
+
+            // Scroll reveal via IntersectionObserver
+            const reveals = document.querySelectorAll('.reveal');
+            if ('IntersectionObserver' in window) {
+                const observer = new IntersectionObserver((entries) => {
+                    entries.forEach((entry) => {
+                        if (entry.isIntersecting) {
+                            entry.target.classList.add('visible');
+                            observer.unobserve(entry.target);
+                        }
+                    });
+                }, { threshold: 0.08 });
+                reveals.forEach((el) => observer.observe(el));
+            } else {
+                reveals.forEach((el) => el.classList.add('visible'));
+            }
+        }
+
+        /* --------------------------------------------------------------------
+           9. RESPONSIVE GLOWING CONSTELLATION CANVAS (Starts on window.onload)
+           -------------------------------------------------------------------- */
+        function initBackgroundCanvas() {
+            const canvas = document.getElementById('bg-canvas');
+            if (!canvas) return;
+            const ctx = canvas.getContext('2d');
+            if (!ctx) return;
+
+            const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            let width = 0;
+            let height = 0;
+            let particles = [];
+            const mouse = { x: -9999, y: -9999 };
+
+            function resizeCanvas() {
+                width = canvas.width = window.innerWidth;
+                height = canvas.height = window.innerHeight;
+                const count = Math.min(58, Math.max(20, Math.floor((width * height) / 28000)));
+                particles = Array.from({ length: count }, () => ({
+                    x: Math.random() * width,
+                    y: Math.random() * height,
+                    vx: (Math.random() - 0.5) * 0.35,
+                    vy: (Math.random() - 0.5) * 0.35,
+                    r: Math.random() * 1.8 + 0.8
+                }));
+            }
+
+            window.addEventListener('resize', resizeCanvas);
+            window.addEventListener('mousemove', (e) => {
+                mouse.x = e.clientX;
+                mouse.y = e.clientY;
+            }, { passive: true });
+
+            resizeCanvas();
+
+            function drawFrame() {
+                ctx.clearRect(0, 0, width, height);
+                const styles = getComputedStyle(document.documentElement);
+                const glowRgb = styles.getPropertyValue('--glow-rgb').trim() || '34, 211, 238';
+
+                for (let i = 0; i < particles.length; i++) {
+                    const p = particles[i];
+                    if (!prefersReducedMotion) {
+                        p.x += p.vx;
+                        p.y += p.vy;
+                        if (p.x < 0 || p.x > width) p.vx *= -1;
+                        if (p.y < 0 || p.y > height) p.vy *= -1;
+                    }
+
+                    ctx.beginPath();
+                    ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+                    ctx.fillStyle = `rgba(${glowRgb}, 0.55)`;
+                    ctx.fill();
+
+                    // Connect nearby nodes
+                    for (let j = i + 1; j < particles.length; j++) {
+                        const q = particles[j];
+                        const dx = p.x - q.x;
+                        const dy = p.y - q.y;
+                        const dist = Math.hypot(dx, dy);
+                        if (dist < 125) {
+                            ctx.beginPath();
+                            ctx.moveTo(p.x, p.y);
+                            ctx.lineTo(q.x, q.y);
+                            ctx.strokeStyle = `rgba(${glowRgb}, ${(1 - dist / 125) * 0.16})`;
+                            ctx.lineWidth = 0.8;
+                            ctx.stroke();
+                        }
+                    }
+
+                    // Subtle link to cursor
+                    const md = Math.hypot(p.x - mouse.x, p.y - mouse.y);
+                    if (md < 145) {
+                        ctx.beginPath();
+                        ctx.moveTo(p.x, p.y);
+                        ctx.lineTo(mouse.x, mouse.y);
+                        ctx.strokeStyle = `rgba(${glowRgb}, ${(1 - md / 145) * 0.28})`;
+                        ctx.lineWidth = 0.9;
+                        ctx.stroke();
+                    }
+                }
+
+                if (!prefersReducedMotion) {
+                    requestAnimationFrame(drawFrame);
+                }
+            }
+
+            drawFrame();
+        }
+
+        /* --------------------------------------------------------------------
+           10. INITIALIZE EVERYTHING ON WINDOW LOAD
+           -------------------------------------------------------------------- */
+        window.onload = function () {
+            try {
+                if (window.lucide) lucide.createIcons();
+                const yearEl = document.getElementById('footer-year');
+                if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+                initThemeSwitcher();
+                initTypewriter();
+                initTerminal();
+                initProjectsAndSpotlight();
+                initContactControls();
+                initNavigationAndScroll();
+                initBackgroundCanvas();
+                loadGitHubRepos(false);
+
+                const refreshBtn = document.getElementById('refresh-github-btn');
+                if (refreshBtn) {
+                    refreshBtn.addEventListener('click', () => {
+                        loadGitHubRepos(true);
+                        showToast('Refreshing GitHub repository cache...', 'refresh-cw');
+                    });
+                }
+            } catch (err) {
+                console.error('Portfolio initialization warning:', err);
+            }
+        };
+    </script>
+</body>
+</html>
